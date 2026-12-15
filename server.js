@@ -7,6 +7,21 @@ const path = require("path");
 const app = express();
 
 app.use(express.json());
+
+// Block write operations in read-only mode
+app.use((req, res, next) => {
+  if (
+    process.env.READ_ONLY === "true" &&
+    !["GET", "HEAD", "OPTIONS"].includes(req.method)
+  ) {
+    return res.status(403).json({
+      message: "This application is read-only.",
+    });
+  }
+
+  next();
+});
+
 app.use(express.static(path.join(__dirname, "public")));
 
 // Register Mongoose Models
