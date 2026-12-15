@@ -1,0 +1,128 @@
+[
+  {
+    "_id": {
+      "$oid": "b1c6adef77518aaf64c7b41c"
+    },
+    "name": "Women's World Cup",
+    "type": "Cup",
+    "level": "International",
+    "gender": "Women"
+  },
+  {
+    "_id": {
+      "$oid": "564810ccb8361acdd0d0c321"
+    },
+    "name": "Gold Cup",
+    "type": "Cup",
+    "level": "International",
+    "gender": "Men"
+  },
+  {
+    "_id": {
+      "$oid": "dd0fadd349f6c91cd1cc0a34"
+    },
+    "name": "Friendly",
+    "type": "Friendly",
+    "level": "International",
+    "gender": "Women"
+  },
+  {
+    "_id": {
+      "$oid": "9bf1d1142ea1737fa4f9e1ea"
+    },
+    "name": "WC Qualifier",
+    "type": "Qualifier",
+    "level": "International",
+    "gender": "Men"
+  },
+  {
+    "_id": {
+      "$oid": "9485a43e2494551105895df6"
+    },
+    "name": "Tournament of Nations",
+    "type": "Cup",
+    "level": "International",
+    "gender": "Women"
+  },
+  {
+    "_id": {
+      "$oid": "717908930f2c6be8d666c787"
+    },
+    "name": "Friendly",
+    "type": "Friendly",
+    "level": "International",
+    "gender": "Men"
+  },
+  {
+    "_id": {
+      "$oid": "a059da61de56c027be78ffda"
+    },
+    "name": "Victory Tour",
+    "type": "Friendly",
+    "level": "International",
+    "gender": "Women"
+  },
+  {
+    "_id": {
+      "$oid": "895fec2ebfdf8dc8915579c2"
+    },
+    "name": "Copa America",
+    "type": "Cup",
+    "level": "International",
+    "gender": "Men"
+  },
+  {
+    "_id": {
+      "$oid": "8ee075fbd0de0b3cf95bb5dd"
+    },
+    "name": "Major League Soccer",
+    "type": "League",
+    "level": "Club",
+    "gender": "Men"
+  },
+  {
+    "_id": {
+      "$oid": "224d58f42d98d09d6c53bdc2"
+    },
+    "name": "US Open Cup",
+    "type": "Cup",
+    "level": "Club",
+    "gender": "Men"
+  },
+  {
+    "_id": {
+      "$oid": "d61bf65be1e112771ea4dfe1"
+    },
+    "name": "Leagues Cup",
+    "type": "Cup",
+    "level": "Club",
+    "gender": "Men"
+  },
+  {
+    "_id": {
+      "$oid": "9b90beda1fcb0296d8fe3a65"
+    },
+    "name": "National Women’s Soccer League",
+    "type": "League",
+    "level": "Club",
+    "gender": "Women"
+  },
+  {
+    "_id": {
+      "$oid": "b1f64fc5f224c23ee637e7ba"
+    },
+    "name": "Challenge Cup",
+    "type": "Cup",
+    "level": "Club",
+    "gender": "Women"
+  },
+  {
+    "_id": {
+      "$oid": "b5bbf4f8b6eff92e37396aeb"
+    },
+    "name": "Premier League",
+    "type": "League",
+    "level": "Club",
+    "gender": "Men"
+  }
+]

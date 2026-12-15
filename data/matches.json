@@ -1,0 +1,6958 @@
+[
+  {
+    "_id": {
+      "$oid": "1a2ee0018485afa75e49a646"
+    },
+    "date": {
+      "$date": "2015-03-21T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "awayTeam": {
+      "$oid": "5536b635ce4b0637accdd1cd"
+    },
+    "competition": {
+      "$oid": "8ee075fbd0de0b3cf95bb5dd"
+    },
+    "stadium": null,
+    "round": "Regular Season",
+    "score": {
+      "home": 0,
+      "away": 0
+    },
+    "goals": [],
+    "supportedTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "neutralVenue": false,
+    "notes": ""
+  },
+  {
+    "_id": {
+      "$oid": "6d454872b9b1dc5f10d110b5"
+    },
+    "date": {
+      "$date": "2015-06-08T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "eae0bc34cff97159ffe0a377"
+    },
+    "awayTeam": {
+      "$oid": "86865d3ec3d93d51ffe61540"
+    },
+    "competition": {
+      "$oid": "b1c6adef77518aaf64c7b41c"
+    },
+    "stadium": null,
+    "round": "Group Stage",
+    "score": {
+      "home": 3,
+      "away": 1
+    },
+    "goals": [
+      {
+        "player": {
+          "$oid": "ab5f63d5ca388476f11a447e"
+        },
+        "team": {
+          "$oid": "eae0bc34cff97159ffe0a377"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "ab5f63d5ca388476f11a447e"
+        },
+        "team": {
+          "$oid": "eae0bc34cff97159ffe0a377"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "3748727e1ea59c42fd1a06a8"
+        },
+        "team": {
+          "$oid": "eae0bc34cff97159ffe0a377"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      }
+    ],
+    "supportedTeam": {
+      "$oid": "eae0bc34cff97159ffe0a377"
+    },
+    "neutralVenue": null,
+    "notes": "Original location: Winnipeg, Canada | Home/away designation not supplied; listed team stored first provisionally."
+  },
+  {
+    "_id": {
+      "$oid": "7d3d617202a6be60664646bd"
+    },
+    "date": {
+      "$date": "2015-06-12T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "eae0bc34cff97159ffe0a377"
+    },
+    "awayTeam": {
+      "$oid": "705aa9ed523297662068d6d8"
+    },
+    "competition": {
+      "$oid": "b1c6adef77518aaf64c7b41c"
+    },
+    "stadium": null,
+    "round": "Group Stage",
+    "score": {
+      "home": 0,
+      "away": 0
+    },
+    "goals": [],
+    "supportedTeam": {
+      "$oid": "eae0bc34cff97159ffe0a377"
+    },
+    "neutralVenue": null,
+    "notes": "Original location: Winnipeg, Canada | Home/away designation not supplied; listed team stored first provisionally."
+  },
+  {
+    "_id": {
+      "$oid": "6edea9bafb184208bb7c9013"
+    },
+    "date": {
+      "$date": "2015-07-13T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "57c7cd4d9f9a15d0a562a05d"
+    },
+    "awayTeam": {
+      "$oid": "0d1f1ea4a27a8442c477f26b"
+    },
+    "competition": {
+      "$oid": "564810ccb8361acdd0d0c321"
+    },
+    "stadium": null,
+    "round": "Group Stage",
+    "score": {
+      "home": 1,
+      "away": 1
+    },
+    "goals": [
+      {
+        "player": {
+          "$oid": "0d8e8696e87cf819ffb57737"
+        },
+        "team": {
+          "$oid": "57c7cd4d9f9a15d0a562a05d"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      }
+    ],
+    "supportedTeam": {
+      "$oid": "57c7cd4d9f9a15d0a562a05d"
+    },
+    "neutralVenue": null,
+    "notes": "Original location: Kansas City, KS | Home/away designation not supplied; listed team stored first provisionally."
+  },
+  {
+    "_id": {
+      "$oid": "a22eb28a4f50b51eb9ff633c"
+    },
+    "date": {
+      "$date": "2016-03-20T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "awayTeam": {
+      "$oid": "3efd5ea4d2b5168d178da415"
+    },
+    "competition": {
+      "$oid": "8ee075fbd0de0b3cf95bb5dd"
+    },
+    "stadium": null,
+    "round": "Regular Season",
+    "score": {
+      "home": 1,
+      "away": 0
+    },
+    "goals": [
+      {
+        "player": {
+          "$oid": "2e46edcab9a25fe70cc20d19"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      }
+    ],
+    "supportedTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "neutralVenue": false,
+    "notes": ""
+  },
+  {
+    "_id": {
+      "$oid": "007f476861abc57a1d3dd60f"
+    },
+    "date": {
+      "$date": "2016-05-27T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "awayTeam": {
+      "$oid": "dec92a34d30d09a17b301212"
+    },
+    "competition": {
+      "$oid": "8ee075fbd0de0b3cf95bb5dd"
+    },
+    "stadium": null,
+    "round": "Regular Season",
+    "score": {
+      "home": 0,
+      "away": 1
+    },
+    "goals": [],
+    "supportedTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "neutralVenue": false,
+    "notes": ""
+  },
+  {
+    "_id": {
+      "$oid": "71f4db7ef1e10a71359d1436"
+    },
+    "date": {
+      "$date": "2016-07-22T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "eae0bc34cff97159ffe0a377"
+    },
+    "awayTeam": {
+      "$oid": "f55c4ceee77b5ab705185e88"
+    },
+    "competition": {
+      "$oid": "dd0fadd349f6c91cd1cc0a34"
+    },
+    "stadium": null,
+    "round": null,
+    "score": {
+      "home": 4,
+      "away": 0
+    },
+    "goals": [
+      {
+        "player": {
+          "$oid": "e3b422229943192bde9b6a22"
+        },
+        "team": {
+          "$oid": "eae0bc34cff97159ffe0a377"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "4bdf66343852769fc67853fd"
+        },
+        "team": {
+          "$oid": "eae0bc34cff97159ffe0a377"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "5d5cc685d0decaed50f541da"
+        },
+        "team": {
+          "$oid": "eae0bc34cff97159ffe0a377"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "3748727e1ea59c42fd1a06a8"
+        },
+        "team": {
+          "$oid": "eae0bc34cff97159ffe0a377"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      }
+    ],
+    "supportedTeam": {
+      "$oid": "eae0bc34cff97159ffe0a377"
+    },
+    "neutralVenue": null,
+    "notes": "Original location: Kansas City, KS | Home/away designation not supplied; listed team stored first provisionally."
+  },
+  {
+    "_id": {
+      "$oid": "8f6e1f0f3ce4b8e923bfdcd0"
+    },
+    "date": {
+      "$date": "2016-07-24T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "awayTeam": {
+      "$oid": "a2d2aa952e3b51d3f817aef2"
+    },
+    "competition": {
+      "$oid": "8ee075fbd0de0b3cf95bb5dd"
+    },
+    "stadium": null,
+    "round": "Regular Season",
+    "score": {
+      "home": 3,
+      "away": 0
+    },
+    "goals": [
+      {
+        "player": {
+          "$oid": "5dac8af49c0014921b6be7ba"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "5dac8af49c0014921b6be7ba"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "e8ffc2542fa5279deac50c48"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      }
+    ],
+    "supportedTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "neutralVenue": false,
+    "notes": ""
+  },
+  {
+    "_id": {
+      "$oid": "9e8d5f38d15cc5043db7a576"
+    },
+    "date": {
+      "$date": "2016-11-11T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "57c7cd4d9f9a15d0a562a05d"
+    },
+    "awayTeam": {
+      "$oid": "e7ff2d4b2163af3d1943d8b5"
+    },
+    "competition": {
+      "$oid": "9bf1d1142ea1737fa4f9e1ea"
+    },
+    "stadium": null,
+    "round": null,
+    "score": {
+      "home": 1,
+      "away": 2
+    },
+    "goals": [
+      {
+        "player": {
+          "$oid": "bb57a0fd126613f20fb4a82d"
+        },
+        "team": {
+          "$oid": "57c7cd4d9f9a15d0a562a05d"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      }
+    ],
+    "supportedTeam": {
+      "$oid": "57c7cd4d9f9a15d0a562a05d"
+    },
+    "neutralVenue": null,
+    "notes": "Original location: Columbus, OH | Home/away designation not supplied; listed team stored first provisionally."
+  },
+  {
+    "_id": {
+      "$oid": "d078a3ad255bef812f08fd0c"
+    },
+    "date": {
+      "$date": "2017-03-18T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "awayTeam": {
+      "$oid": "2cd819cc0b7c8ffd38823f02"
+    },
+    "competition": {
+      "$oid": "8ee075fbd0de0b3cf95bb5dd"
+    },
+    "stadium": null,
+    "round": "Regular Season",
+    "score": {
+      "home": 2,
+      "away": 1
+    },
+    "goals": [
+      {
+        "player": {
+          "$oid": "bed466d9b4cccde789978c7d"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "8deeefabb620252daea2450f"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Own Goal"
+      }
+    ],
+    "supportedTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "neutralVenue": false,
+    "notes": ""
+  },
+  {
+    "_id": {
+      "$oid": "674aeea6a2480e503ca5c064"
+    },
+    "date": {
+      "$date": "2017-05-17T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "awayTeam": {
+      "$oid": "a2d2aa952e3b51d3f817aef2"
+    },
+    "competition": {
+      "$oid": "8ee075fbd0de0b3cf95bb5dd"
+    },
+    "stadium": null,
+    "round": "Regular Season",
+    "score": {
+      "home": 3,
+      "away": 0
+    },
+    "goals": [
+      {
+        "player": {
+          "$oid": "a1f27cefe32e490e0efdff29"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "a1f27cefe32e490e0efdff29"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "a1f27cefe32e490e0efdff29"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      }
+    ],
+    "supportedTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "neutralVenue": false,
+    "notes": ""
+  },
+  {
+    "_id": {
+      "$oid": "56d975d9795288fae2fff0fd"
+    },
+    "date": {
+      "$date": "2017-06-03T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "awayTeam": {
+      "$oid": "b10277e4d6bad040e59f0430"
+    },
+    "competition": {
+      "$oid": "8ee075fbd0de0b3cf95bb5dd"
+    },
+    "stadium": null,
+    "round": "Regular Season",
+    "score": {
+      "home": 3,
+      "away": 0
+    },
+    "goals": [
+      {
+        "player": {
+          "$oid": "301bef25381d03fe97a14a61"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "7ce55824da972fe3ff0daaa2"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "d8388155b2d639fdb7fa91fc"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      }
+    ],
+    "supportedTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "neutralVenue": false,
+    "notes": ""
+  },
+  {
+    "_id": {
+      "$oid": "91fe5e0401539f39a603c0e2"
+    },
+    "date": {
+      "$date": "2017-07-08T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "57c7cd4d9f9a15d0a562a05d"
+    },
+    "awayTeam": {
+      "$oid": "0d1f1ea4a27a8442c477f26b"
+    },
+    "competition": {
+      "$oid": "564810ccb8361acdd0d0c321"
+    },
+    "stadium": null,
+    "round": "Group Stage",
+    "score": {
+      "home": 1,
+      "away": 1
+    },
+    "goals": [
+      {
+        "player": {
+          "$oid": "5dac8af49c0014921b6be7ba"
+        },
+        "team": {
+          "$oid": "57c7cd4d9f9a15d0a562a05d"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      }
+    ],
+    "supportedTeam": {
+      "$oid": "57c7cd4d9f9a15d0a562a05d"
+    },
+    "neutralVenue": null,
+    "notes": "Original location: Nashville, TN | Home/away designation not supplied; listed team stored first provisionally."
+  },
+  {
+    "_id": {
+      "$oid": "2d6906a818a49ecf54b610eb"
+    },
+    "date": {
+      "$date": "2017-07-12T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "57c7cd4d9f9a15d0a562a05d"
+    },
+    "awayTeam": {
+      "$oid": "c223c7317e7a0b695881e749"
+    },
+    "competition": {
+      "$oid": "564810ccb8361acdd0d0c321"
+    },
+    "stadium": null,
+    "round": "Group Stage",
+    "score": {
+      "home": 3,
+      "away": 2
+    },
+    "goals": [
+      {
+        "player": {
+          "$oid": "b8de6a961a554cb15f0bd375"
+        },
+        "team": {
+          "$oid": "57c7cd4d9f9a15d0a562a05d"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "e7c6b32e605a6a8a75d13b79"
+        },
+        "team": {
+          "$oid": "57c7cd4d9f9a15d0a562a05d"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "e7c6b32e605a6a8a75d13b79"
+        },
+        "team": {
+          "$oid": "57c7cd4d9f9a15d0a562a05d"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      }
+    ],
+    "supportedTeam": {
+      "$oid": "57c7cd4d9f9a15d0a562a05d"
+    },
+    "neutralVenue": null,
+    "notes": "Original location: Tampa, FL | Home/away designation not supplied; listed team stored first provisionally."
+  },
+  {
+    "_id": {
+      "$oid": "56a0865a8571c2eade6196f9"
+    },
+    "date": {
+      "$date": "2017-07-15T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "57c7cd4d9f9a15d0a562a05d"
+    },
+    "awayTeam": {
+      "$oid": "b80452bd75e7f66aa1f55802"
+    },
+    "competition": {
+      "$oid": "564810ccb8361acdd0d0c321"
+    },
+    "stadium": null,
+    "round": "Group Stage",
+    "score": {
+      "home": 3,
+      "away": 0
+    },
+    "goals": [
+      {
+        "player": {
+          "$oid": "7ed542c0a03f323937c9557a"
+        },
+        "team": {
+          "$oid": "57c7cd4d9f9a15d0a562a05d"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "b823825a1fb2f8388ded2564"
+        },
+        "team": {
+          "$oid": "57c7cd4d9f9a15d0a562a05d"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "d5a899552ca1deefd6c5f68a"
+        },
+        "team": {
+          "$oid": "57c7cd4d9f9a15d0a562a05d"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      }
+    ],
+    "supportedTeam": {
+      "$oid": "57c7cd4d9f9a15d0a562a05d"
+    },
+    "neutralVenue": null,
+    "notes": "Original location: Cleveland, OH | Home/away designation not supplied; listed team stored first provisionally."
+  },
+  {
+    "_id": {
+      "$oid": "ec7924d475108edeef887442"
+    },
+    "date": {
+      "$date": "2017-07-19T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "57c7cd4d9f9a15d0a562a05d"
+    },
+    "awayTeam": {
+      "$oid": "ddcce20074382bd4475c764d"
+    },
+    "competition": {
+      "$oid": "564810ccb8361acdd0d0c321"
+    },
+    "stadium": null,
+    "round": "Quarterfinal",
+    "score": {
+      "home": 2,
+      "away": 0
+    },
+    "goals": [
+      {
+        "player": {
+          "$oid": "b8de6a961a554cb15f0bd375"
+        },
+        "team": {
+          "$oid": "57c7cd4d9f9a15d0a562a05d"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "62a78e7b959cc384ab829fd1"
+        },
+        "team": {
+          "$oid": "57c7cd4d9f9a15d0a562a05d"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      }
+    ],
+    "supportedTeam": {
+      "$oid": "57c7cd4d9f9a15d0a562a05d"
+    },
+    "neutralVenue": null,
+    "notes": "Original location: Philadelphia, PA | Home/away designation not supplied; listed team stored first provisionally."
+  },
+  {
+    "_id": {
+      "$oid": "c3898e24a19a96353d7562f1"
+    },
+    "date": {
+      "$date": "2017-07-22T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "57c7cd4d9f9a15d0a562a05d"
+    },
+    "awayTeam": {
+      "$oid": "aae4a808bc4eb63845212c9e"
+    },
+    "competition": {
+      "$oid": "564810ccb8361acdd0d0c321"
+    },
+    "stadium": null,
+    "round": "Semifinal",
+    "score": {
+      "home": 2,
+      "away": 0
+    },
+    "goals": [
+      {
+        "player": {
+          "$oid": "8610f25cad748a1f319a7607"
+        },
+        "team": {
+          "$oid": "57c7cd4d9f9a15d0a562a05d"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "9431811697b704771714475d"
+        },
+        "team": {
+          "$oid": "57c7cd4d9f9a15d0a562a05d"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      }
+    ],
+    "supportedTeam": {
+      "$oid": "57c7cd4d9f9a15d0a562a05d"
+    },
+    "neutralVenue": null,
+    "notes": "Original location: Arrlington, TX | Home/away designation not supplied; listed team stored first provisionally."
+  },
+  {
+    "_id": {
+      "$oid": "a67c7215ccc092b6b506a989"
+    },
+    "date": {
+      "$date": "2017-08-06T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "awayTeam": {
+      "$oid": "6b56b59d3753b96a374dcb2e"
+    },
+    "competition": {
+      "$oid": "8ee075fbd0de0b3cf95bb5dd"
+    },
+    "stadium": null,
+    "round": "Regular Season",
+    "score": {
+      "home": 1,
+      "away": 1
+    },
+    "goals": [
+      {
+        "player": {
+          "$oid": "bed466d9b4cccde789978c7d"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Penalty"
+      }
+    ],
+    "supportedTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "neutralVenue": false,
+    "notes": ""
+  },
+  {
+    "_id": {
+      "$oid": "32d5df4b750d7ddab6a74567"
+    },
+    "date": {
+      "$date": "2017-09-01T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "57c7cd4d9f9a15d0a562a05d"
+    },
+    "awayTeam": {
+      "$oid": "aae4a808bc4eb63845212c9e"
+    },
+    "competition": {
+      "$oid": "9bf1d1142ea1737fa4f9e1ea"
+    },
+    "stadium": null,
+    "round": null,
+    "score": {
+      "home": 0,
+      "away": 2
+    },
+    "goals": [],
+    "supportedTeam": {
+      "$oid": "57c7cd4d9f9a15d0a562a05d"
+    },
+    "neutralVenue": null,
+    "notes": "Original location: Harrison, NJ | Home/away designation not supplied; listed team stored first provisionally."
+  },
+  {
+    "_id": {
+      "$oid": "666df8837c8570c978a33e27"
+    },
+    "date": {
+      "$date": "2018-03-04T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "awayTeam": {
+      "$oid": "bf3ea8154e7623c435d7dcd8"
+    },
+    "competition": {
+      "$oid": "8ee075fbd0de0b3cf95bb5dd"
+    },
+    "stadium": null,
+    "round": "Regular Season",
+    "score": {
+      "home": 0,
+      "away": 2
+    },
+    "goals": [],
+    "supportedTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "neutralVenue": false,
+    "notes": ""
+  },
+  {
+    "_id": {
+      "$oid": "402cd8949e28bcc29daa871e"
+    },
+    "date": {
+      "$date": "2018-06-23T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "awayTeam": {
+      "$oid": "f047443638b1d42b63a39beb"
+    },
+    "competition": {
+      "$oid": "8ee075fbd0de0b3cf95bb5dd"
+    },
+    "stadium": null,
+    "round": "Regular Season",
+    "score": {
+      "home": 3,
+      "away": 2
+    },
+    "goals": [
+      {
+        "player": {
+          "$oid": "7af734b27b7dbb8bb1296980"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "65ce92ea324ab3e142b34757"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "fa6089f1893730841e05f1b6"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      }
+    ],
+    "supportedTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "neutralVenue": false,
+    "notes": ""
+  },
+  {
+    "_id": {
+      "$oid": "641dd5f7cf23ca7e03bfb5ef"
+    },
+    "date": {
+      "$date": "2018-07-26T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "eae0bc34cff97159ffe0a377"
+    },
+    "awayTeam": {
+      "$oid": "fc3fd0c6f7af3ba123e6cd61"
+    },
+    "competition": {
+      "$oid": "9485a43e2494551105895df6"
+    },
+    "stadium": null,
+    "round": null,
+    "score": {
+      "home": 4,
+      "away": 2
+    },
+    "goals": [
+      {
+        "player": {
+          "$oid": "e63f75e6371572c89109a4df"
+        },
+        "team": {
+          "$oid": "eae0bc34cff97159ffe0a377"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "e63f75e6371572c89109a4df"
+        },
+        "team": {
+          "$oid": "eae0bc34cff97159ffe0a377"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "e63f75e6371572c89109a4df"
+        },
+        "team": {
+          "$oid": "eae0bc34cff97159ffe0a377"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "ab5f63d5ca388476f11a447e"
+        },
+        "team": {
+          "$oid": "eae0bc34cff97159ffe0a377"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      }
+    ],
+    "supportedTeam": {
+      "$oid": "eae0bc34cff97159ffe0a377"
+    },
+    "neutralVenue": null,
+    "notes": "Original location: Kansas City, KS | Home/away designation not supplied; listed team stored first provisionally."
+  },
+  {
+    "_id": {
+      "$oid": "e7c025befce5f0c76d6f791c"
+    },
+    "date": {
+      "$date": "2018-09-11T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "57c7cd4d9f9a15d0a562a05d"
+    },
+    "awayTeam": {
+      "$oid": "e7ff2d4b2163af3d1943d8b5"
+    },
+    "competition": {
+      "$oid": "717908930f2c6be8d666c787"
+    },
+    "stadium": null,
+    "round": null,
+    "score": {
+      "home": 1,
+      "away": 0
+    },
+    "goals": [
+      {
+        "player": {
+          "$oid": "68985adb36287f8e93b34010"
+        },
+        "team": {
+          "$oid": "57c7cd4d9f9a15d0a562a05d"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      }
+    ],
+    "supportedTeam": {
+      "$oid": "57c7cd4d9f9a15d0a562a05d"
+    },
+    "neutralVenue": null,
+    "notes": "Original location: Nashville, TN | Home/away designation not supplied; listed team stored first provisionally."
+  },
+  {
+    "_id": {
+      "$oid": "6eb26add4e436f27df92b2ca"
+    },
+    "date": {
+      "$date": "2018-09-30T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "awayTeam": {
+      "$oid": "0c72fefc9b04fcde9e58bdde"
+    },
+    "competition": {
+      "$oid": "8ee075fbd0de0b3cf95bb5dd"
+    },
+    "stadium": null,
+    "round": "Regular Season",
+    "score": {
+      "home": 1,
+      "away": 1
+    },
+    "goals": [
+      {
+        "player": {
+          "$oid": "301bef25381d03fe97a14a61"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      }
+    ],
+    "supportedTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "neutralVenue": false,
+    "notes": ""
+  },
+  {
+    "_id": {
+      "$oid": "61611564aad3e4769623f56e"
+    },
+    "date": {
+      "$date": "2018-11-11T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "awayTeam": {
+      "$oid": "0c72fefc9b04fcde9e58bdde"
+    },
+    "competition": {
+      "$oid": "8ee075fbd0de0b3cf95bb5dd"
+    },
+    "stadium": null,
+    "round": "Playoffs",
+    "score": {
+      "home": 4,
+      "away": 2
+    },
+    "goals": [
+      {
+        "player": {
+          "$oid": "65ce92ea324ab3e142b34757"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "7af734b27b7dbb8bb1296980"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "7af734b27b7dbb8bb1296980"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "18b5f24e8e13308727c8a11d"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      }
+    ],
+    "supportedTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "neutralVenue": false,
+    "notes": ""
+  },
+  {
+    "_id": {
+      "$oid": "e2688003a065ea1aa5629537"
+    },
+    "date": {
+      "$date": "2019-03-21T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "57c7cd4d9f9a15d0a562a05d"
+    },
+    "awayTeam": {
+      "$oid": "72d04f7a0c3d5e0e67e618b9"
+    },
+    "competition": {
+      "$oid": "717908930f2c6be8d666c787"
+    },
+    "stadium": null,
+    "round": null,
+    "score": {
+      "home": 1,
+      "away": 0
+    },
+    "goals": [
+      {
+        "player": {
+          "$oid": "cabbbb9cbb9515c84cccdc47"
+        },
+        "team": {
+          "$oid": "57c7cd4d9f9a15d0a562a05d"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      }
+    ],
+    "supportedTeam": {
+      "$oid": "57c7cd4d9f9a15d0a562a05d"
+    },
+    "neutralVenue": null,
+    "notes": "Original location: Orlando, FL | Home/away designation not supplied; listed team stored first provisionally."
+  },
+  {
+    "_id": {
+      "$oid": "917d5b0b5a6ca41c70fbec36"
+    },
+    "date": {
+      "$date": "2019-05-16T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "eae0bc34cff97159ffe0a377"
+    },
+    "awayTeam": {
+      "$oid": "5af893e4f5bfa347ba57b06c"
+    },
+    "competition": {
+      "$oid": "dd0fadd349f6c91cd1cc0a34"
+    },
+    "stadium": null,
+    "round": null,
+    "score": {
+      "home": 5,
+      "away": 0
+    },
+    "goals": [
+      {
+        "player": {
+          "$oid": "78573f827f4dbc680d1f8ed8"
+        },
+        "team": {
+          "$oid": "eae0bc34cff97159ffe0a377"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "2b38afc553fb365d59f8c2cf"
+        },
+        "team": {
+          "$oid": "eae0bc34cff97159ffe0a377"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "5d5cc685d0decaed50f541da"
+        },
+        "team": {
+          "$oid": "eae0bc34cff97159ffe0a377"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "5d5cc685d0decaed50f541da"
+        },
+        "team": {
+          "$oid": "eae0bc34cff97159ffe0a377"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "54368affc5ce8b899011feaf"
+        },
+        "team": {
+          "$oid": "eae0bc34cff97159ffe0a377"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      }
+    ],
+    "supportedTeam": {
+      "$oid": "eae0bc34cff97159ffe0a377"
+    },
+    "neutralVenue": null,
+    "notes": "Original location: St. Louis, MO | Home/away designation not supplied; listed team stored first provisionally."
+  },
+  {
+    "_id": {
+      "$oid": "09e2ebe3246dc5bed7552a8f"
+    },
+    "date": {
+      "$date": "2019-06-22T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "57c7cd4d9f9a15d0a562a05d"
+    },
+    "awayTeam": {
+      "$oid": "0ef5a3ccc1f7eb111c4d8212"
+    },
+    "competition": {
+      "$oid": "564810ccb8361acdd0d0c321"
+    },
+    "stadium": null,
+    "round": "Group Stage",
+    "score": {
+      "home": 6,
+      "away": 0
+    },
+    "goals": [
+      {
+        "player": {
+          "$oid": "78468426c6af5520b67ec520"
+        },
+        "team": {
+          "$oid": "57c7cd4d9f9a15d0a562a05d"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "78468426c6af5520b67ec520"
+        },
+        "team": {
+          "$oid": "57c7cd4d9f9a15d0a562a05d"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "cabbbb9cbb9515c84cccdc47"
+        },
+        "team": {
+          "$oid": "57c7cd4d9f9a15d0a562a05d"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "cabbbb9cbb9515c84cccdc47"
+        },
+        "team": {
+          "$oid": "57c7cd4d9f9a15d0a562a05d"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "193b7c802b45c54954d7343c"
+        },
+        "team": {
+          "$oid": "57c7cd4d9f9a15d0a562a05d"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "a73176213c2dcccd49bba639"
+        },
+        "team": {
+          "$oid": "57c7cd4d9f9a15d0a562a05d"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      }
+    ],
+    "supportedTeam": {
+      "$oid": "57c7cd4d9f9a15d0a562a05d"
+    },
+    "neutralVenue": null,
+    "notes": "Original location: Cleveland, OH | Home/away designation not supplied; listed team stored first provisionally."
+  },
+  {
+    "_id": {
+      "$oid": "3ebd8c8a212c48c686083e18"
+    },
+    "date": {
+      "$date": "2019-06-26T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "57c7cd4d9f9a15d0a562a05d"
+    },
+    "awayTeam": {
+      "$oid": "0d1f1ea4a27a8442c477f26b"
+    },
+    "competition": {
+      "$oid": "564810ccb8361acdd0d0c321"
+    },
+    "stadium": null,
+    "round": "Group Stage",
+    "score": {
+      "home": 1,
+      "away": 0
+    },
+    "goals": [
+      {
+        "player": {
+          "$oid": "8610f25cad748a1f319a7607"
+        },
+        "team": {
+          "$oid": "57c7cd4d9f9a15d0a562a05d"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      }
+    ],
+    "supportedTeam": {
+      "$oid": "57c7cd4d9f9a15d0a562a05d"
+    },
+    "neutralVenue": null,
+    "notes": "Original location: Kansas City, KS | Home/away designation not supplied; listed team stored first provisionally."
+  },
+  {
+    "_id": {
+      "$oid": "b0bcae341f2915902e26c258"
+    },
+    "date": {
+      "$date": "2019-06-30T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "57c7cd4d9f9a15d0a562a05d"
+    },
+    "awayTeam": {
+      "$oid": "eb2166353fefd54fbc5ba1d3"
+    },
+    "competition": {
+      "$oid": "564810ccb8361acdd0d0c321"
+    },
+    "stadium": null,
+    "round": "Quarterfinal",
+    "score": {
+      "home": 1,
+      "away": 0
+    },
+    "goals": [
+      {
+        "player": {
+          "$oid": "459badf5eb4f4f018fbb2069"
+        },
+        "team": {
+          "$oid": "57c7cd4d9f9a15d0a562a05d"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      }
+    ],
+    "supportedTeam": {
+      "$oid": "57c7cd4d9f9a15d0a562a05d"
+    },
+    "neutralVenue": null,
+    "notes": "Original location: Philadelphia, PA | Home/away designation not supplied; listed team stored first provisionally."
+  },
+  {
+    "_id": {
+      "$oid": "c36edd0c327515aff099bc43"
+    },
+    "date": {
+      "$date": "2019-07-03T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "57c7cd4d9f9a15d0a562a05d"
+    },
+    "awayTeam": {
+      "$oid": "274f23723aab0e994927840f"
+    },
+    "competition": {
+      "$oid": "564810ccb8361acdd0d0c321"
+    },
+    "stadium": null,
+    "round": "Semifinal",
+    "score": {
+      "home": 3,
+      "away": 1
+    },
+    "goals": [
+      {
+        "player": {
+          "$oid": "459badf5eb4f4f018fbb2069"
+        },
+        "team": {
+          "$oid": "57c7cd4d9f9a15d0a562a05d"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "193b7c802b45c54954d7343c"
+        },
+        "team": {
+          "$oid": "57c7cd4d9f9a15d0a562a05d"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "193b7c802b45c54954d7343c"
+        },
+        "team": {
+          "$oid": "57c7cd4d9f9a15d0a562a05d"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      }
+    ],
+    "supportedTeam": {
+      "$oid": "57c7cd4d9f9a15d0a562a05d"
+    },
+    "neutralVenue": null,
+    "notes": "Original location: Nashville, TN | Home/away designation not supplied; listed team stored first provisionally."
+  },
+  {
+    "_id": {
+      "$oid": "4d334c14c6c8b4d6eb6687f5"
+    },
+    "date": {
+      "$date": "2019-07-07T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "57c7cd4d9f9a15d0a562a05d"
+    },
+    "awayTeam": {
+      "$oid": "e7ff2d4b2163af3d1943d8b5"
+    },
+    "competition": {
+      "$oid": "564810ccb8361acdd0d0c321"
+    },
+    "stadium": null,
+    "round": "Final",
+    "score": {
+      "home": 0,
+      "away": 1
+    },
+    "goals": [],
+    "supportedTeam": {
+      "$oid": "57c7cd4d9f9a15d0a562a05d"
+    },
+    "neutralVenue": null,
+    "notes": "Original location: Chicago, IL | Home/away designation not supplied; listed team stored first provisionally."
+  },
+  {
+    "_id": {
+      "$oid": "6b001ff6818d58602934344f"
+    },
+    "date": {
+      "$date": "2019-08-22T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "awayTeam": {
+      "$oid": "b10277e4d6bad040e59f0430"
+    },
+    "competition": {
+      "$oid": "8ee075fbd0de0b3cf95bb5dd"
+    },
+    "stadium": null,
+    "round": "Regular Season",
+    "score": {
+      "home": 1,
+      "away": 0
+    },
+    "goals": [
+      {
+        "player": {
+          "$oid": "40ee79e0ac0cf703c2cf77bc"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      }
+    ],
+    "supportedTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "neutralVenue": false,
+    "notes": ""
+  },
+  {
+    "_id": {
+      "$oid": "60ef9a9286a2c6e305383575"
+    },
+    "date": {
+      "$date": "2019-09-21T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "awayTeam": {
+      "$oid": "b2bd6b4ba9c7ff468e75ae6c"
+    },
+    "competition": {
+      "$oid": "8ee075fbd0de0b3cf95bb5dd"
+    },
+    "stadium": null,
+    "round": "Regular Season",
+    "score": {
+      "home": 2,
+      "away": 3
+    },
+    "goals": [
+      {
+        "player": {
+          "$oid": "a1f27cefe32e490e0efdff29"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "78a0cf16afc31f9b6a543c61"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Own Goal"
+      }
+    ],
+    "supportedTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "neutralVenue": false,
+    "notes": ""
+  },
+  {
+    "_id": {
+      "$oid": "b771f5830c1d5f9fa9c9ae6b"
+    },
+    "date": {
+      "$date": "2019-10-06T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "eae0bc34cff97159ffe0a377"
+    },
+    "awayTeam": {
+      "$oid": "5b2483664eb1e6a0d4ef238f"
+    },
+    "competition": {
+      "$oid": "a059da61de56c027be78ffda"
+    },
+    "stadium": null,
+    "round": null,
+    "score": {
+      "home": 1,
+      "away": 1
+    },
+    "goals": [
+      {
+        "player": {
+          "$oid": "5d5cc685d0decaed50f541da"
+        },
+        "team": {
+          "$oid": "eae0bc34cff97159ffe0a377"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      }
+    ],
+    "supportedTeam": {
+      "$oid": "eae0bc34cff97159ffe0a377"
+    },
+    "neutralVenue": null,
+    "notes": "Original location: Chicago, IL | Home/away designation not supplied; listed team stored first provisionally."
+  },
+  {
+    "_id": {
+      "$oid": "8d1f3e39ca53307cbbcd2a1e"
+    },
+    "date": {
+      "$date": "2020-03-07T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "awayTeam": {
+      "$oid": "f047443638b1d42b63a39beb"
+    },
+    "competition": {
+      "$oid": "8ee075fbd0de0b3cf95bb5dd"
+    },
+    "stadium": null,
+    "round": "Regular Season",
+    "score": {
+      "home": 4,
+      "away": 0
+    },
+    "goals": [
+      {
+        "player": {
+          "$oid": "bafc890e4bf742e94ce698a8"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "0b2069515a53fc669455d30f"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "12aa4a9d3ce2c32a7cddc32b"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "fa6089f1893730841e05f1b6"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      }
+    ],
+    "supportedTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "neutralVenue": false,
+    "notes": ""
+  },
+  {
+    "_id": {
+      "$oid": "e16e19dacce12e1ca1f79207"
+    },
+    "date": {
+      "$date": "2021-05-16T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "awayTeam": {
+      "$oid": "3db6b2e290aca90c3188a894"
+    },
+    "competition": {
+      "$oid": "8ee075fbd0de0b3cf95bb5dd"
+    },
+    "stadium": null,
+    "round": "Regular Season",
+    "score": {
+      "home": 3,
+      "away": 0
+    },
+    "goals": [
+      {
+        "player": {
+          "$oid": "7af734b27b7dbb8bb1296980"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "bafc890e4bf742e94ce698a8"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "bafc890e4bf742e94ce698a8"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      }
+    ],
+    "supportedTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "neutralVenue": false,
+    "notes": ""
+  },
+  {
+    "_id": {
+      "$oid": "feb37e89ecd8b9a6486ec241"
+    },
+    "date": {
+      "$date": "2021-05-26T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "609664b703977f206d81399b"
+    },
+    "awayTeam": {
+      "$oid": "ea5c47f1d6496016794c5353"
+    },
+    "competition": {
+      "$oid": "9b90beda1fcb0296d8fe3a65"
+    },
+    "stadium": null,
+    "round": "Regular Season",
+    "score": {
+      "home": 0,
+      "away": 2
+    },
+    "goals": [],
+    "supportedTeam": {
+      "$oid": "609664b703977f206d81399b"
+    },
+    "neutralVenue": false,
+    "notes": ""
+  },
+  {
+    "_id": {
+      "$oid": "e6f3becf9e2d03fe177a3fe8"
+    },
+    "date": {
+      "$date": "2021-06-23T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "awayTeam": {
+      "$oid": "b2bd6b4ba9c7ff468e75ae6c"
+    },
+    "competition": {
+      "$oid": "8ee075fbd0de0b3cf95bb5dd"
+    },
+    "stadium": null,
+    "round": "Regular Season",
+    "score": {
+      "home": 3,
+      "away": 1
+    },
+    "goals": [
+      {
+        "player": {
+          "$oid": "7af734b27b7dbb8bb1296980"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "7af734b27b7dbb8bb1296980"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "29246be52fbdf6b35a9d8c35"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      }
+    ],
+    "supportedTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "neutralVenue": false,
+    "notes": ""
+  },
+  {
+    "_id": {
+      "$oid": "a57a6cfc2693d9e28bcc2d1c"
+    },
+    "date": {
+      "$date": "2021-07-11T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "57c7cd4d9f9a15d0a562a05d"
+    },
+    "awayTeam": {
+      "$oid": "15bc6cc18f24df0b91d18b5b"
+    },
+    "competition": {
+      "$oid": "564810ccb8361acdd0d0c321"
+    },
+    "stadium": null,
+    "round": "Group Stage",
+    "score": {
+      "home": 1,
+      "away": 0
+    },
+    "goals": [
+      {
+        "player": {
+          "$oid": "297b3a6bf804b5a5cddb8bd2"
+        },
+        "team": {
+          "$oid": "57c7cd4d9f9a15d0a562a05d"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      }
+    ],
+    "supportedTeam": {
+      "$oid": "57c7cd4d9f9a15d0a562a05d"
+    },
+    "neutralVenue": null,
+    "notes": "Original location: Kansas City, KS | Home/away designation not supplied; listed team stored first provisionally."
+  },
+  {
+    "_id": {
+      "$oid": "e7515ec1e8fccf8fb904bfeb"
+    },
+    "date": {
+      "$date": "2021-07-15T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "57c7cd4d9f9a15d0a562a05d"
+    },
+    "awayTeam": {
+      "$oid": "c223c7317e7a0b695881e749"
+    },
+    "competition": {
+      "$oid": "564810ccb8361acdd0d0c321"
+    },
+    "stadium": null,
+    "round": "Group Stage",
+    "score": {
+      "home": 6,
+      "away": 1
+    },
+    "goals": [
+      {
+        "player": {
+          "$oid": "cfdfd47575b8a3cb22340ad5"
+        },
+        "team": {
+          "$oid": "57c7cd4d9f9a15d0a562a05d"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "cfdfd47575b8a3cb22340ad5"
+        },
+        "team": {
+          "$oid": "57c7cd4d9f9a15d0a562a05d"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "1c5665e2ba0f45df39c8fa6b"
+        },
+        "team": {
+          "$oid": "57c7cd4d9f9a15d0a562a05d"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Own Goal"
+      },
+      {
+        "player": {
+          "$oid": "d7fa0bb0b807e854d46f1d2a"
+        },
+        "team": {
+          "$oid": "57c7cd4d9f9a15d0a562a05d"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "cabbbb9cbb9515c84cccdc47"
+        },
+        "team": {
+          "$oid": "57c7cd4d9f9a15d0a562a05d"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "ad4d49a603463de11f2599bc"
+        },
+        "team": {
+          "$oid": "57c7cd4d9f9a15d0a562a05d"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      }
+    ],
+    "supportedTeam": {
+      "$oid": "57c7cd4d9f9a15d0a562a05d"
+    },
+    "neutralVenue": null,
+    "notes": "Original location: Kansas City, KS | Home/away designation not supplied; listed team stored first provisionally."
+  },
+  {
+    "_id": {
+      "$oid": "78d2e83c43c864b529c54353"
+    },
+    "date": {
+      "$date": "2021-07-18T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "57c7cd4d9f9a15d0a562a05d"
+    },
+    "awayTeam": {
+      "$oid": "7f24df6ca1741c8364d46f6f"
+    },
+    "competition": {
+      "$oid": "564810ccb8361acdd0d0c321"
+    },
+    "stadium": null,
+    "round": "Group Stage",
+    "score": {
+      "home": 1,
+      "away": 0
+    },
+    "goals": [
+      {
+        "player": {
+          "$oid": "e2ad45e0c2e05450f8e954f9"
+        },
+        "team": {
+          "$oid": "57c7cd4d9f9a15d0a562a05d"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      }
+    ],
+    "supportedTeam": {
+      "$oid": "57c7cd4d9f9a15d0a562a05d"
+    },
+    "neutralVenue": null,
+    "notes": "Original location: Kansas City, KS | Home/away designation not supplied; listed team stored first provisionally."
+  },
+  {
+    "_id": {
+      "$oid": "89a1ce19cdc4faf98a415dde"
+    },
+    "date": {
+      "$date": "2021-07-31T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "awayTeam": {
+      "$oid": "e272176cfef328b9ffe22f24"
+    },
+    "competition": {
+      "$oid": "8ee075fbd0de0b3cf95bb5dd"
+    },
+    "stadium": null,
+    "round": "Regular Season",
+    "score": {
+      "home": 1,
+      "away": 2
+    },
+    "goals": [
+      {
+        "player": {
+          "$oid": "b45cdd7aef9366216b08af96"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      }
+    ],
+    "supportedTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "neutralVenue": false,
+    "notes": ""
+  },
+  {
+    "_id": {
+      "$oid": "dc047ee344c3f5d069b01191"
+    },
+    "date": {
+      "$date": "2021-08-18T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "awayTeam": {
+      "$oid": "5536b635ce4b0637accdd1cd"
+    },
+    "competition": {
+      "$oid": "8ee075fbd0de0b3cf95bb5dd"
+    },
+    "stadium": null,
+    "round": "Regular Season",
+    "score": {
+      "home": 1,
+      "away": 1
+    },
+    "goals": [
+      {
+        "player": {
+          "$oid": "7af734b27b7dbb8bb1296980"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      }
+    ],
+    "supportedTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "neutralVenue": false,
+    "notes": ""
+  },
+  {
+    "_id": {
+      "$oid": "31ed1fc33527b398eef185ce"
+    },
+    "date": {
+      "$date": "2021-08-28T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "awayTeam": {
+      "$oid": "b2bd6b4ba9c7ff468e75ae6c"
+    },
+    "competition": {
+      "$oid": "8ee075fbd0de0b3cf95bb5dd"
+    },
+    "stadium": null,
+    "round": "Regular Season",
+    "score": {
+      "home": 1,
+      "away": 1
+    },
+    "goals": [
+      {
+        "player": {
+          "$oid": "b45cdd7aef9366216b08af96"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      }
+    ],
+    "supportedTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "neutralVenue": false,
+    "notes": ""
+  },
+  {
+    "_id": {
+      "$oid": "29caf5d1da1e77064e26e557"
+    },
+    "date": {
+      "$date": "2021-09-05T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "57c7cd4d9f9a15d0a562a05d"
+    },
+    "awayTeam": {
+      "$oid": "7f24df6ca1741c8364d46f6f"
+    },
+    "competition": {
+      "$oid": "9bf1d1142ea1737fa4f9e1ea"
+    },
+    "stadium": null,
+    "round": null,
+    "score": {
+      "home": 1,
+      "away": 1
+    },
+    "goals": [
+      {
+        "player": {
+          "$oid": "18449ad58d2fae7243ed2c34"
+        },
+        "team": {
+          "$oid": "57c7cd4d9f9a15d0a562a05d"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      }
+    ],
+    "supportedTeam": {
+      "$oid": "57c7cd4d9f9a15d0a562a05d"
+    },
+    "neutralVenue": null,
+    "notes": "Original location: Nashville, TN | Home/away designation not supplied; listed team stored first provisionally."
+  },
+  {
+    "_id": {
+      "$oid": "e9b0cb2c15dc631ae61d2724"
+    },
+    "date": {
+      "$date": "2021-09-11T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "awayTeam": {
+      "$oid": "65745638d2ed23d27e298464"
+    },
+    "competition": {
+      "$oid": "8ee075fbd0de0b3cf95bb5dd"
+    },
+    "stadium": null,
+    "round": "Regular Season",
+    "score": {
+      "home": 2,
+      "away": 0
+    },
+    "goals": [
+      {
+        "player": {
+          "$oid": "233a939d606d2566837870b6"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "b45cdd7aef9366216b08af96"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      }
+    ],
+    "supportedTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "neutralVenue": false,
+    "notes": ""
+  },
+  {
+    "_id": {
+      "$oid": "2c2f6e75f723224b237f684c"
+    },
+    "date": {
+      "$date": "2021-09-15T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "awayTeam": {
+      "$oid": "b10277e4d6bad040e59f0430"
+    },
+    "competition": {
+      "$oid": "8ee075fbd0de0b3cf95bb5dd"
+    },
+    "stadium": null,
+    "round": "Regular Season",
+    "score": {
+      "home": 4,
+      "away": 0
+    },
+    "goals": [
+      {
+        "player": {
+          "$oid": "fa6089f1893730841e05f1b6"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "7af734b27b7dbb8bb1296980"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "b45cdd7aef9366216b08af96"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Penalty"
+      },
+      {
+        "player": {
+          "$oid": "5dcadebd6af92ca289e6ed5f"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      }
+    ],
+    "supportedTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "neutralVenue": false,
+    "notes": ""
+  },
+  {
+    "_id": {
+      "$oid": "41b790f13b0341efebc0e791"
+    },
+    "date": {
+      "$date": "2021-09-26T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "awayTeam": {
+      "$oid": "a2d2aa952e3b51d3f817aef2"
+    },
+    "competition": {
+      "$oid": "8ee075fbd0de0b3cf95bb5dd"
+    },
+    "stadium": null,
+    "round": "Regular Season",
+    "score": {
+      "home": 1,
+      "away": 2
+    },
+    "goals": [
+      {
+        "player": {
+          "$oid": "b45cdd7aef9366216b08af96"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      }
+    ],
+    "supportedTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "neutralVenue": false,
+    "notes": ""
+  },
+  {
+    "_id": {
+      "$oid": "29881a7d36a44ffbaa0e6af9"
+    },
+    "date": {
+      "$date": "2021-10-03T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "awayTeam": {
+      "$oid": "f047443638b1d42b63a39beb"
+    },
+    "competition": {
+      "$oid": "8ee075fbd0de0b3cf95bb5dd"
+    },
+    "stadium": null,
+    "round": "Regular Season",
+    "score": {
+      "home": 4,
+      "away": 2
+    },
+    "goals": [
+      {
+        "player": {
+          "$oid": "b45cdd7aef9366216b08af96"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Penalty"
+      },
+      {
+        "player": {
+          "$oid": "b45cdd7aef9366216b08af96"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Penalty"
+      },
+      {
+        "player": {
+          "$oid": "7af734b27b7dbb8bb1296980"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "12aa4a9d3ce2c32a7cddc32b"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      }
+    ],
+    "supportedTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "neutralVenue": false,
+    "notes": ""
+  },
+  {
+    "_id": {
+      "$oid": "3f57dd10b6e28ff4137c9095"
+    },
+    "date": {
+      "$date": "2021-10-21T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "eae0bc34cff97159ffe0a377"
+    },
+    "awayTeam": {
+      "$oid": "5b2483664eb1e6a0d4ef238f"
+    },
+    "competition": {
+      "$oid": "dd0fadd349f6c91cd1cc0a34"
+    },
+    "stadium": null,
+    "round": null,
+    "score": {
+      "home": 0,
+      "away": 0
+    },
+    "goals": [],
+    "supportedTeam": {
+      "$oid": "eae0bc34cff97159ffe0a377"
+    },
+    "neutralVenue": null,
+    "notes": "Original location: Kansas City, KS | Home/away designation not supplied; listed team stored first provisionally."
+  },
+  {
+    "_id": {
+      "$oid": "bd9cf78e8046531bcb1cd74b"
+    },
+    "date": {
+      "$date": "2021-10-27T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "awayTeam": {
+      "$oid": "5ac457ffb64a57529fbddd37"
+    },
+    "competition": {
+      "$oid": "8ee075fbd0de0b3cf95bb5dd"
+    },
+    "stadium": null,
+    "round": "Regular Season",
+    "score": {
+      "home": 2,
+      "away": 0
+    },
+    "goals": [
+      {
+        "player": {
+          "$oid": "b45cdd7aef9366216b08af96"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "b45cdd7aef9366216b08af96"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      }
+    ],
+    "supportedTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "neutralVenue": false,
+    "notes": ""
+  },
+  {
+    "_id": {
+      "$oid": "f04ee46edf96497d2e887ccc"
+    },
+    "date": {
+      "$date": "2021-10-30T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "609664b703977f206d81399b"
+    },
+    "awayTeam": {
+      "$oid": "f6eb689d85601f02eda67f48"
+    },
+    "competition": {
+      "$oid": "9b90beda1fcb0296d8fe3a65"
+    },
+    "stadium": null,
+    "round": "Regular Season",
+    "score": {
+      "home": 0,
+      "away": 3
+    },
+    "goals": [],
+    "supportedTeam": {
+      "$oid": "609664b703977f206d81399b"
+    },
+    "neutralVenue": false,
+    "notes": ""
+  },
+  {
+    "_id": {
+      "$oid": "8c5a8466c24c369ff86d04ea"
+    },
+    "date": {
+      "$date": "2021-11-07T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "awayTeam": {
+      "$oid": "0c72fefc9b04fcde9e58bdde"
+    },
+    "competition": {
+      "$oid": "8ee075fbd0de0b3cf95bb5dd"
+    },
+    "stadium": null,
+    "round": "Regular Season",
+    "score": {
+      "home": 0,
+      "away": 1
+    },
+    "goals": [],
+    "supportedTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "neutralVenue": false,
+    "notes": ""
+  },
+  {
+    "_id": {
+      "$oid": "49c7822dd10a2a9ff5ef8e3e"
+    },
+    "date": {
+      "$date": "2021-11-12T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "57c7cd4d9f9a15d0a562a05d"
+    },
+    "awayTeam": {
+      "$oid": "e7ff2d4b2163af3d1943d8b5"
+    },
+    "competition": {
+      "$oid": "9bf1d1142ea1737fa4f9e1ea"
+    },
+    "stadium": null,
+    "round": null,
+    "score": {
+      "home": 2,
+      "away": 0
+    },
+    "goals": [
+      {
+        "player": {
+          "$oid": "193b7c802b45c54954d7343c"
+        },
+        "team": {
+          "$oid": "57c7cd4d9f9a15d0a562a05d"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "459badf5eb4f4f018fbb2069"
+        },
+        "team": {
+          "$oid": "57c7cd4d9f9a15d0a562a05d"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      }
+    ],
+    "supportedTeam": {
+      "$oid": "57c7cd4d9f9a15d0a562a05d"
+    },
+    "neutralVenue": null,
+    "notes": "Original location: Cincinnati, OH | Home/away designation not supplied; listed team stored first provisionally."
+  },
+  {
+    "_id": {
+      "$oid": "43f18305c57b0d7fe9f71d32"
+    },
+    "date": {
+      "$date": "2021-11-20T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "awayTeam": {
+      "$oid": "3db6b2e290aca90c3188a894"
+    },
+    "competition": {
+      "$oid": "8ee075fbd0de0b3cf95bb5dd"
+    },
+    "stadium": null,
+    "round": "Playoffs",
+    "score": {
+      "home": 3,
+      "away": 1
+    },
+    "goals": [
+      {
+        "player": {
+          "$oid": "fa6089f1893730841e05f1b6"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "8305f5de526c0001f981b44d"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "517939a76e674201c73189a5"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      }
+    ],
+    "supportedTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "neutralVenue": false,
+    "notes": ""
+  },
+  {
+    "_id": {
+      "$oid": "fe88cfb61dfcf35ad0786944"
+    },
+    "date": {
+      "$date": "2021-11-28T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "awayTeam": {
+      "$oid": "0c72fefc9b04fcde9e58bdde"
+    },
+    "competition": {
+      "$oid": "8ee075fbd0de0b3cf95bb5dd"
+    },
+    "stadium": null,
+    "round": "Playoffs",
+    "score": {
+      "home": 1,
+      "away": 2
+    },
+    "goals": [
+      {
+        "player": {
+          "$oid": "b45cdd7aef9366216b08af96"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Penalty"
+      }
+    ],
+    "supportedTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "neutralVenue": false,
+    "notes": ""
+  },
+  {
+    "_id": {
+      "$oid": "06b27ffecb55aaeb679ee2ef"
+    },
+    "date": {
+      "$date": "2022-03-05T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "awayTeam": {
+      "$oid": "f047443638b1d42b63a39beb"
+    },
+    "competition": {
+      "$oid": "8ee075fbd0de0b3cf95bb5dd"
+    },
+    "stadium": null,
+    "round": "Regular Season",
+    "score": {
+      "home": 1,
+      "away": 0
+    },
+    "goals": [
+      {
+        "player": {
+          "$oid": "8b9c8d82ad469ecbcdacb080"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      }
+    ],
+    "supportedTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "neutralVenue": false,
+    "notes": ""
+  },
+  {
+    "_id": {
+      "$oid": "926c3b362ca7298e42a50f59"
+    },
+    "date": {
+      "$date": "2022-03-26T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "awayTeam": {
+      "$oid": "0c72fefc9b04fcde9e58bdde"
+    },
+    "competition": {
+      "$oid": "8ee075fbd0de0b3cf95bb5dd"
+    },
+    "stadium": null,
+    "round": "Regular Season",
+    "score": {
+      "home": 1,
+      "away": 0
+    },
+    "goals": [
+      {
+        "player": {
+          "$oid": "b45cdd7aef9366216b08af96"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      }
+    ],
+    "supportedTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "neutralVenue": false,
+    "notes": ""
+  },
+  {
+    "_id": {
+      "$oid": "d1d9bcde3cd7ec84795648e0"
+    },
+    "date": {
+      "$date": "2022-04-09T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "awayTeam": {
+      "$oid": "97e2d0f637bb1121ef2a7e88"
+    },
+    "competition": {
+      "$oid": "8ee075fbd0de0b3cf95bb5dd"
+    },
+    "stadium": null,
+    "round": "Regular Season",
+    "score": {
+      "home": 1,
+      "away": 2
+    },
+    "goals": [
+      {
+        "player": {
+          "$oid": "8b9c8d82ad469ecbcdacb080"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      }
+    ],
+    "supportedTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "neutralVenue": false,
+    "notes": ""
+  },
+  {
+    "_id": {
+      "$oid": "2b63663b2223e76f8e1a27e1"
+    },
+    "date": {
+      "$date": "2022-04-15T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "609664b703977f206d81399b"
+    },
+    "awayTeam": {
+      "$oid": "eabaa27d00e252ae98d91dcd"
+    },
+    "competition": {
+      "$oid": "b1f64fc5f224c23ee637e7ba"
+    },
+    "stadium": null,
+    "round": null,
+    "score": {
+      "home": 2,
+      "away": 1
+    },
+    "goals": [
+      {
+        "player": {
+          "$oid": "45eb4ec0b6ac00273193b565"
+        },
+        "team": {
+          "$oid": "609664b703977f206d81399b"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "8efa3f0b9db8bca5ec99b933"
+        },
+        "team": {
+          "$oid": "609664b703977f206d81399b"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      }
+    ],
+    "supportedTeam": {
+      "$oid": "609664b703977f206d81399b"
+    },
+    "neutralVenue": false,
+    "notes": ""
+  },
+  {
+    "_id": {
+      "$oid": "4b1f75097ef6792bf08be8b4"
+    },
+    "date": {
+      "$date": "2022-04-23T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "awayTeam": {
+      "$oid": "95c2467eb3c7cb6cd8178bd8"
+    },
+    "competition": {
+      "$oid": "8ee075fbd0de0b3cf95bb5dd"
+    },
+    "stadium": null,
+    "round": "Regular Season",
+    "score": {
+      "home": 0,
+      "away": 0
+    },
+    "goals": [],
+    "supportedTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "neutralVenue": false,
+    "notes": ""
+  },
+  {
+    "_id": {
+      "$oid": "e0826d8148d32cb30c41001c"
+    },
+    "date": {
+      "$date": "2022-04-24T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "609664b703977f206d81399b"
+    },
+    "awayTeam": {
+      "$oid": "ea5c47f1d6496016794c5353"
+    },
+    "competition": {
+      "$oid": "b1f64fc5f224c23ee637e7ba"
+    },
+    "stadium": null,
+    "round": null,
+    "score": {
+      "home": 2,
+      "away": 1
+    },
+    "goals": [
+      {
+        "player": {
+          "$oid": "dc5609490eaf09adbc1c5283"
+        },
+        "team": {
+          "$oid": "609664b703977f206d81399b"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "45eb4ec0b6ac00273193b565"
+        },
+        "team": {
+          "$oid": "609664b703977f206d81399b"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      }
+    ],
+    "supportedTeam": {
+      "$oid": "609664b703977f206d81399b"
+    },
+    "neutralVenue": false,
+    "notes": ""
+  },
+  {
+    "_id": {
+      "$oid": "3fa6d3fdc1706359136b8f2c"
+    },
+    "date": {
+      "$date": "2022-05-10T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "awayTeam": {
+      "$oid": "e272176cfef328b9ffe22f24"
+    },
+    "competition": {
+      "$oid": "224d58f42d98d09d6c53bdc2"
+    },
+    "stadium": null,
+    "round": null,
+    "score": {
+      "home": 4,
+      "away": 2
+    },
+    "goals": [
+      {
+        "player": {
+          "$oid": "3e5706a5efdeb83825606598"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "24d8075abaac01ebc8742de1"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "3a0dde8498fd5d4dba429e9b"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Own Goal"
+      },
+      {
+        "player": {
+          "$oid": "fa6089f1893730841e05f1b6"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      }
+    ],
+    "supportedTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "neutralVenue": false,
+    "notes": ""
+  },
+  {
+    "_id": {
+      "$oid": "a0d9d35ca3975e4b6f6aed5d"
+    },
+    "date": {
+      "$date": "2022-05-18T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "awayTeam": {
+      "$oid": "b2bd6b4ba9c7ff468e75ae6c"
+    },
+    "competition": {
+      "$oid": "8ee075fbd0de0b3cf95bb5dd"
+    },
+    "stadium": null,
+    "round": "Regular Season",
+    "score": {
+      "home": 2,
+      "away": 1
+    },
+    "goals": [
+      {
+        "player": {
+          "$oid": "7af734b27b7dbb8bb1296980"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "7af734b27b7dbb8bb1296980"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      }
+    ],
+    "supportedTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "neutralVenue": false,
+    "notes": ""
+  },
+  {
+    "_id": {
+      "$oid": "23e6382cb8da2437c033a1e6"
+    },
+    "date": {
+      "$date": "2022-05-25T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "awayTeam": {
+      "$oid": "f047443638b1d42b63a39beb"
+    },
+    "competition": {
+      "$oid": "224d58f42d98d09d6c53bdc2"
+    },
+    "stadium": null,
+    "round": null,
+    "score": {
+      "home": 2,
+      "away": 1
+    },
+    "goals": [
+      {
+        "player": {
+          "$oid": "b45cdd7aef9366216b08af96"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "b45cdd7aef9366216b08af96"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      }
+    ],
+    "supportedTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "neutralVenue": false,
+    "notes": ""
+  },
+  {
+    "_id": {
+      "$oid": "1ac779e53efa8cda62c4416e"
+    },
+    "date": {
+      "$date": "2022-05-28T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "awayTeam": {
+      "$oid": "3db6b2e290aca90c3188a894"
+    },
+    "competition": {
+      "$oid": "8ee075fbd0de0b3cf95bb5dd"
+    },
+    "stadium": null,
+    "round": "Regular Season",
+    "score": {
+      "home": 0,
+      "away": 1
+    },
+    "goals": [],
+    "supportedTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "neutralVenue": false,
+    "notes": ""
+  },
+  {
+    "_id": {
+      "$oid": "c2ecd6803da647b8bbeaafd2"
+    },
+    "date": {
+      "$date": "2022-05-30T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "609664b703977f206d81399b"
+    },
+    "awayTeam": {
+      "$oid": "b34750212a815cac87c657e8"
+    },
+    "competition": {
+      "$oid": "9b90beda1fcb0296d8fe3a65"
+    },
+    "stadium": null,
+    "round": "Regular Season",
+    "score": {
+      "home": 1,
+      "away": 0
+    },
+    "goals": [
+      {
+        "player": {
+          "$oid": "0bc1cbd8a20c0b78764d0c15"
+        },
+        "team": {
+          "$oid": "609664b703977f206d81399b"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Penalty"
+      }
+    ],
+    "supportedTeam": {
+      "$oid": "609664b703977f206d81399b"
+    },
+    "neutralVenue": false,
+    "notes": ""
+  },
+  {
+    "_id": {
+      "$oid": "6afc11151058d7ab617e5422"
+    },
+    "date": {
+      "$date": "2022-06-05T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "57c7cd4d9f9a15d0a562a05d"
+    },
+    "awayTeam": {
+      "$oid": "b51fa0a13b7ba9406573d737"
+    },
+    "competition": {
+      "$oid": "717908930f2c6be8d666c787"
+    },
+    "stadium": null,
+    "round": null,
+    "score": {
+      "home": 0,
+      "away": 0
+    },
+    "goals": [],
+    "supportedTeam": {
+      "$oid": "57c7cd4d9f9a15d0a562a05d"
+    },
+    "neutralVenue": null,
+    "notes": "Original location: Kansas City, KS | Home/away designation not supplied; listed team stored first provisionally."
+  },
+  {
+    "_id": {
+      "$oid": "c547e73d961d2b8d6e660cfe"
+    },
+    "date": {
+      "$date": "2022-06-11T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "609664b703977f206d81399b"
+    },
+    "awayTeam": {
+      "$oid": "555cbb6e6bfb8bc7eaa65322"
+    },
+    "competition": {
+      "$oid": "9b90beda1fcb0296d8fe3a65"
+    },
+    "stadium": null,
+    "round": "Regular Season",
+    "score": {
+      "home": 1,
+      "away": 0
+    },
+    "goals": [
+      {
+        "player": {
+          "$oid": "45eb4ec0b6ac00273193b565"
+        },
+        "team": {
+          "$oid": "609664b703977f206d81399b"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      }
+    ],
+    "supportedTeam": {
+      "$oid": "609664b703977f206d81399b"
+    },
+    "neutralVenue": false,
+    "notes": ""
+  },
+  {
+    "_id": {
+      "$oid": "571ffe12c7908597cb2411e1"
+    },
+    "date": {
+      "$date": "2022-06-22T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "awayTeam": {
+      "$oid": "aad3cd28ff06bae7bb2adf47"
+    },
+    "competition": {
+      "$oid": "224d58f42d98d09d6c53bdc2"
+    },
+    "stadium": null,
+    "round": null,
+    "score": {
+      "home": 6,
+      "away": 0
+    },
+    "goals": [
+      {
+        "player": {
+          "$oid": "7af734b27b7dbb8bb1296980"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "7af734b27b7dbb8bb1296980"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "2efc17e840a0336be6f72447"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "fa6089f1893730841e05f1b6"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "29246be52fbdf6b35a9d8c35"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "29246be52fbdf6b35a9d8c35"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      }
+    ],
+    "supportedTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "neutralVenue": false,
+    "notes": ""
+  },
+  {
+    "_id": {
+      "$oid": "a30e57e412bf3e9da33c1bcc"
+    },
+    "date": {
+      "$date": "2022-08-06T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "awayTeam": {
+      "$oid": "5ac457ffb64a57529fbddd37"
+    },
+    "competition": {
+      "$oid": "8ee075fbd0de0b3cf95bb5dd"
+    },
+    "stadium": null,
+    "round": "Regular Season",
+    "score": {
+      "home": 4,
+      "away": 2
+    },
+    "goals": [
+      {
+        "player": {
+          "$oid": "27f61660a22bca79133a89d5"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "53e69014228a0ebdc3b1f4d8"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "53e69014228a0ebdc3b1f4d8"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "7af734b27b7dbb8bb1296980"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      }
+    ],
+    "supportedTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "neutralVenue": false,
+    "notes": ""
+  },
+  {
+    "_id": {
+      "$oid": "21856ac43b87ea98529dcd6a"
+    },
+    "date": {
+      "$date": "2022-08-19T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "609664b703977f206d81399b"
+    },
+    "awayTeam": {
+      "$oid": "24dba893bf1d699198c04690"
+    },
+    "competition": {
+      "$oid": "9b90beda1fcb0296d8fe3a65"
+    },
+    "stadium": null,
+    "round": "Regular Season",
+    "score": {
+      "home": 1,
+      "away": 1
+    },
+    "goals": [
+      {
+        "player": {
+          "$oid": "0bc1cbd8a20c0b78764d0c15"
+        },
+        "team": {
+          "$oid": "609664b703977f206d81399b"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Penalty"
+      }
+    ],
+    "supportedTeam": {
+      "$oid": "609664b703977f206d81399b"
+    },
+    "neutralVenue": false,
+    "notes": ""
+  },
+  {
+    "_id": {
+      "$oid": "7c0fa109ad7e79e3e7c878ab"
+    },
+    "date": {
+      "$date": "2022-08-21T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "awayTeam": {
+      "$oid": "5536b635ce4b0637accdd1cd"
+    },
+    "competition": {
+      "$oid": "8ee075fbd0de0b3cf95bb5dd"
+    },
+    "stadium": null,
+    "round": "Regular Season",
+    "score": {
+      "home": 4,
+      "away": 1
+    },
+    "goals": [
+      {
+        "player": {
+          "$oid": "53e69014228a0ebdc3b1f4d8"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "53e69014228a0ebdc3b1f4d8"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "0232ec2612b46c5c9a277fd8"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "27f61660a22bca79133a89d5"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      }
+    ],
+    "supportedTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "neutralVenue": false,
+    "notes": ""
+  },
+  {
+    "_id": {
+      "$oid": "dc5e39f488ad00612ae36587"
+    },
+    "date": {
+      "$date": "2022-08-27T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "awayTeam": {
+      "$oid": "2cd819cc0b7c8ffd38823f02"
+    },
+    "competition": {
+      "$oid": "8ee075fbd0de0b3cf95bb5dd"
+    },
+    "stadium": null,
+    "round": "Regular Season",
+    "score": {
+      "home": 1,
+      "away": 0
+    },
+    "goals": [
+      {
+        "player": {
+          "$oid": "7af734b27b7dbb8bb1296980"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      }
+    ],
+    "supportedTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "neutralVenue": false,
+    "notes": ""
+  },
+  {
+    "_id": {
+      "$oid": "361023d5a8ea459951210a55"
+    },
+    "date": {
+      "$date": "2022-08-28T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "609664b703977f206d81399b"
+    },
+    "awayTeam": {
+      "$oid": "fcc275aaa1c05dda09447a4a"
+    },
+    "competition": {
+      "$oid": "9b90beda1fcb0296d8fe3a65"
+    },
+    "stadium": null,
+    "round": "Regular Season",
+    "score": {
+      "home": 3,
+      "away": 2
+    },
+    "goals": [
+      {
+        "player": {
+          "$oid": "0bc1cbd8a20c0b78764d0c15"
+        },
+        "team": {
+          "$oid": "609664b703977f206d81399b"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Penalty"
+      },
+      {
+        "player": {
+          "$oid": "b85790db5141f54bf2b5f10a"
+        },
+        "team": {
+          "$oid": "609664b703977f206d81399b"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "45eb4ec0b6ac00273193b565"
+        },
+        "team": {
+          "$oid": "609664b703977f206d81399b"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      }
+    ],
+    "supportedTeam": {
+      "$oid": "609664b703977f206d81399b"
+    },
+    "neutralVenue": false,
+    "notes": ""
+  },
+  {
+    "_id": {
+      "$oid": "d57bb8ea9d6716a8bdbd7839"
+    },
+    "date": {
+      "$date": "2022-09-03T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "eae0bc34cff97159ffe0a377"
+    },
+    "awayTeam": {
+      "$oid": "a944afacc638c034f4f5545c"
+    },
+    "competition": {
+      "$oid": "dd0fadd349f6c91cd1cc0a34"
+    },
+    "stadium": null,
+    "round": null,
+    "score": {
+      "home": 4,
+      "away": 0
+    },
+    "goals": [
+      {
+        "player": {
+          "$oid": "388c8ed98433523ba44f5245"
+        },
+        "team": {
+          "$oid": "eae0bc34cff97159ffe0a377"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "388c8ed98433523ba44f5245"
+        },
+        "team": {
+          "$oid": "eae0bc34cff97159ffe0a377"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "d5dafe8ad60f2f85d47ea63d"
+        },
+        "team": {
+          "$oid": "eae0bc34cff97159ffe0a377"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "e63f75e6371572c89109a4df"
+        },
+        "team": {
+          "$oid": "eae0bc34cff97159ffe0a377"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Penalty"
+      }
+    ],
+    "supportedTeam": {
+      "$oid": "eae0bc34cff97159ffe0a377"
+    },
+    "neutralVenue": null,
+    "notes": "Original location: Kansas City, KS | Home/away designation not supplied; listed team stored first provisionally."
+  },
+  {
+    "_id": {
+      "$oid": "c27b4daea021475298309089"
+    },
+    "date": {
+      "$date": "2022-09-25T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "609664b703977f206d81399b"
+    },
+    "awayTeam": {
+      "$oid": "c99e08d236fcecd48bd87e98"
+    },
+    "competition": {
+      "$oid": "9b90beda1fcb0296d8fe3a65"
+    },
+    "stadium": null,
+    "round": "Regular Season",
+    "score": {
+      "home": 3,
+      "away": 0
+    },
+    "goals": [
+      {
+        "player": {
+          "$oid": "0bc1cbd8a20c0b78764d0c15"
+        },
+        "team": {
+          "$oid": "609664b703977f206d81399b"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "b85790db5141f54bf2b5f10a"
+        },
+        "team": {
+          "$oid": "609664b703977f206d81399b"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "86b43ddba66be3ddcd01b120"
+        },
+        "team": {
+          "$oid": "609664b703977f206d81399b"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      }
+    ],
+    "supportedTeam": {
+      "$oid": "609664b703977f206d81399b"
+    },
+    "neutralVenue": false,
+    "notes": ""
+  },
+  {
+    "_id": {
+      "$oid": "e8d13ce3de47bff8d4d0ed98"
+    },
+    "date": {
+      "$date": "2022-10-02T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "awayTeam": {
+      "$oid": "a2d2aa952e3b51d3f817aef2"
+    },
+    "competition": {
+      "$oid": "8ee075fbd0de0b3cf95bb5dd"
+    },
+    "stadium": null,
+    "round": "Regular Season",
+    "score": {
+      "home": 1,
+      "away": 0
+    },
+    "goals": [
+      {
+        "player": {
+          "$oid": "53e69014228a0ebdc3b1f4d8"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      }
+    ],
+    "supportedTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "neutralVenue": false,
+    "notes": ""
+  },
+  {
+    "_id": {
+      "$oid": "dc642dfbe79aecb9d818663e"
+    },
+    "date": {
+      "$date": "2023-03-11T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "awayTeam": {
+      "$oid": "5ac457ffb64a57529fbddd37"
+    },
+    "competition": {
+      "$oid": "8ee075fbd0de0b3cf95bb5dd"
+    },
+    "stadium": null,
+    "round": "Regular Season",
+    "score": {
+      "home": 0,
+      "away": 0
+    },
+    "goals": [],
+    "supportedTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "neutralVenue": false,
+    "notes": ""
+  },
+  {
+    "_id": {
+      "$oid": "dead226be494ce30e9c68bb5"
+    },
+    "date": {
+      "$date": "2023-03-25T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "awayTeam": {
+      "$oid": "a2d2aa952e3b51d3f817aef2"
+    },
+    "competition": {
+      "$oid": "8ee075fbd0de0b3cf95bb5dd"
+    },
+    "stadium": null,
+    "round": "Regular Season",
+    "score": {
+      "home": 1,
+      "away": 4
+    },
+    "goals": [
+      {
+        "player": {
+          "$oid": "53e69014228a0ebdc3b1f4d8"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      }
+    ],
+    "supportedTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "neutralVenue": false,
+    "notes": ""
+  },
+  {
+    "_id": {
+      "$oid": "ad1ac70aaede571054ecb2fd"
+    },
+    "date": {
+      "$date": "2023-04-08T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "awayTeam": {
+      "$oid": "b2bd6b4ba9c7ff468e75ae6c"
+    },
+    "competition": {
+      "$oid": "8ee075fbd0de0b3cf95bb5dd"
+    },
+    "stadium": null,
+    "round": "Regular Season",
+    "score": {
+      "home": 0,
+      "away": 1
+    },
+    "goals": [],
+    "supportedTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "neutralVenue": false,
+    "notes": ""
+  },
+  {
+    "_id": {
+      "$oid": "b2fd0019b35c4c81e1deadd8"
+    },
+    "date": {
+      "$date": "2023-04-23T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "609664b703977f206d81399b"
+    },
+    "awayTeam": {
+      "$oid": "15906c495bb010d525dc678b"
+    },
+    "competition": {
+      "$oid": "9b90beda1fcb0296d8fe3a65"
+    },
+    "stadium": null,
+    "round": "Regular Season",
+    "score": {
+      "home": 2,
+      "away": 0
+    },
+    "goals": [
+      {
+        "player": {
+          "$oid": "116a28589f78971b994f8f8d"
+        },
+        "team": {
+          "$oid": "609664b703977f206d81399b"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "116a28589f78971b994f8f8d"
+        },
+        "team": {
+          "$oid": "609664b703977f206d81399b"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      }
+    ],
+    "supportedTeam": {
+      "$oid": "609664b703977f206d81399b"
+    },
+    "neutralVenue": false,
+    "notes": ""
+  },
+  {
+    "_id": {
+      "$oid": "491f2c97178fc77b6a2fddae"
+    },
+    "date": {
+      "$date": "2023-04-25T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "awayTeam": {
+      "$oid": "2cdfdf37f2238efb8c18463b"
+    },
+    "competition": {
+      "$oid": "224d58f42d98d09d6c53bdc2"
+    },
+    "stadium": null,
+    "round": null,
+    "score": {
+      "home": 3,
+      "away": 0
+    },
+    "goals": [
+      {
+        "player": {
+          "$oid": "7af734b27b7dbb8bb1296980"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "bafc890e4bf742e94ce698a8"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "24d8075abaac01ebc8742de1"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      }
+    ],
+    "supportedTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "neutralVenue": false,
+    "notes": ""
+  },
+  {
+    "_id": {
+      "$oid": "2eec606d0cd71bf4d54afbc6"
+    },
+    "date": {
+      "$date": "2023-05-14T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "609664b703977f206d81399b"
+    },
+    "awayTeam": {
+      "$oid": "af874deb51a9675327f7af1e"
+    },
+    "competition": {
+      "$oid": "9b90beda1fcb0296d8fe3a65"
+    },
+    "stadium": null,
+    "round": "Regular Season",
+    "score": {
+      "home": 0,
+      "away": 2
+    },
+    "goals": [],
+    "supportedTeam": {
+      "$oid": "609664b703977f206d81399b"
+    },
+    "neutralVenue": false,
+    "notes": ""
+  },
+  {
+    "_id": {
+      "$oid": "b8f4fb8972905aa77b511887"
+    },
+    "date": {
+      "$date": "2023-05-20T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "63f1a10de2ad352363069134"
+    },
+    "awayTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "competition": {
+      "$oid": "8ee075fbd0de0b3cf95bb5dd"
+    },
+    "stadium": null,
+    "round": "Regular Season",
+    "score": {
+      "home": 4,
+      "away": 0
+    },
+    "goals": [],
+    "supportedTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "neutralVenue": false,
+    "notes": ""
+  },
+  {
+    "_id": {
+      "$oid": "00c792c373ac3bc05c9a953f"
+    },
+    "date": {
+      "$date": "2023-05-31T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "awayTeam": {
+      "$oid": "e272176cfef328b9ffe22f24"
+    },
+    "competition": {
+      "$oid": "8ee075fbd0de0b3cf95bb5dd"
+    },
+    "stadium": null,
+    "round": "Regular Season",
+    "score": {
+      "home": 2,
+      "away": 1
+    },
+    "goals": [
+      {
+        "player": {
+          "$oid": "12aa4a9d3ce2c32a7cddc32b"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "7af734b27b7dbb8bb1296980"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      }
+    ],
+    "supportedTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "neutralVenue": false,
+    "notes": ""
+  },
+  {
+    "_id": {
+      "$oid": "9a2a55909b7a0c7c915a3644"
+    },
+    "date": {
+      "$date": "2023-06-03T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "609664b703977f206d81399b"
+    },
+    "awayTeam": {
+      "$oid": "fcc275aaa1c05dda09447a4a"
+    },
+    "competition": {
+      "$oid": "9b90beda1fcb0296d8fe3a65"
+    },
+    "stadium": null,
+    "round": "Regular Season",
+    "score": {
+      "home": 1,
+      "away": 0
+    },
+    "goals": [
+      {
+        "player": {
+          "$oid": "45eb4ec0b6ac00273193b565"
+        },
+        "team": {
+          "$oid": "609664b703977f206d81399b"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      }
+    ],
+    "supportedTeam": {
+      "$oid": "609664b703977f206d81399b"
+    },
+    "neutralVenue": false,
+    "notes": ""
+  },
+  {
+    "_id": {
+      "$oid": "b078c6fb4a735a11fb1db3fe"
+    },
+    "date": {
+      "$date": "2023-06-14T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "609664b703977f206d81399b"
+    },
+    "awayTeam": {
+      "$oid": "ea5c47f1d6496016794c5353"
+    },
+    "competition": {
+      "$oid": "b1f64fc5f224c23ee637e7ba"
+    },
+    "stadium": null,
+    "round": null,
+    "score": {
+      "home": 4,
+      "away": 0
+    },
+    "goals": [
+      {
+        "player": {
+          "$oid": "116a28589f78971b994f8f8d"
+        },
+        "team": {
+          "$oid": "609664b703977f206d81399b"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "116a28589f78971b994f8f8d"
+        },
+        "team": {
+          "$oid": "609664b703977f206d81399b"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "aa8bcf34bad0b9725ffedcd7"
+        },
+        "team": {
+          "$oid": "609664b703977f206d81399b"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "b85790db5141f54bf2b5f10a"
+        },
+        "team": {
+          "$oid": "609664b703977f206d81399b"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      }
+    ],
+    "supportedTeam": {
+      "$oid": "609664b703977f206d81399b"
+    },
+    "neutralVenue": false,
+    "notes": ""
+  },
+  {
+    "_id": {
+      "$oid": "da945c77b219700d2d8fbc8c"
+    },
+    "date": {
+      "$date": "2023-06-28T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "57c7cd4d9f9a15d0a562a05d"
+    },
+    "awayTeam": {
+      "$oid": "6cafa7d81cc18fd591624ddc"
+    },
+    "competition": {
+      "$oid": "564810ccb8361acdd0d0c321"
+    },
+    "stadium": null,
+    "round": "Group Stage",
+    "score": {
+      "home": 6,
+      "away": 0
+    },
+    "goals": [
+      {
+        "player": {
+          "$oid": "cc7cbf12d3eeeb70125c94f4"
+        },
+        "team": {
+          "$oid": "57c7cd4d9f9a15d0a562a05d"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "cc7cbf12d3eeeb70125c94f4"
+        },
+        "team": {
+          "$oid": "57c7cd4d9f9a15d0a562a05d"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "b7f1af05e93cf7e7f5b456f8"
+        },
+        "team": {
+          "$oid": "57c7cd4d9f9a15d0a562a05d"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "d112bd4247986c2b57083c33"
+        },
+        "team": {
+          "$oid": "57c7cd4d9f9a15d0a562a05d"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "d112bd4247986c2b57083c33"
+        },
+        "team": {
+          "$oid": "57c7cd4d9f9a15d0a562a05d"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "d112bd4247986c2b57083c33"
+        },
+        "team": {
+          "$oid": "57c7cd4d9f9a15d0a562a05d"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      }
+    ],
+    "supportedTeam": {
+      "$oid": "57c7cd4d9f9a15d0a562a05d"
+    },
+    "neutralVenue": null,
+    "notes": "Original location: St. Louis, MO | Home/away designation not supplied; listed team stored first provisionally."
+  },
+  {
+    "_id": {
+      "$oid": "fdbb2a62e263f3892928fc16"
+    },
+    "date": {
+      "$date": "2023-08-18T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "609664b703977f206d81399b"
+    },
+    "awayTeam": {
+      "$oid": "f6eb689d85601f02eda67f48"
+    },
+    "competition": {
+      "$oid": "9b90beda1fcb0296d8fe3a65"
+    },
+    "stadium": null,
+    "round": "Regular Season",
+    "score": {
+      "home": 1,
+      "away": 0
+    },
+    "goals": [
+      {
+        "player": {
+          "$oid": "b85790db5141f54bf2b5f10a"
+        },
+        "team": {
+          "$oid": "609664b703977f206d81399b"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      }
+    ],
+    "supportedTeam": {
+      "$oid": "609664b703977f206d81399b"
+    },
+    "neutralVenue": false,
+    "notes": ""
+  },
+  {
+    "_id": {
+      "$oid": "c7bfd56a0d8ec202a88c8f14"
+    },
+    "date": {
+      "$date": "2023-09-24T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "d16d3363d7deb47684a27f61"
+    },
+    "awayTeam": {
+      "$oid": "d0c5087cd6fe290e7018e121"
+    },
+    "competition": {
+      "$oid": "b5bbf4f8b6eff92e37396aeb"
+    },
+    "stadium": null,
+    "round": null,
+    "score": {
+      "home": 0,
+      "away": 1
+    },
+    "goals": [],
+    "supportedTeam": {
+      "$oid": "d16d3363d7deb47684a27f61"
+    },
+    "neutralVenue": false,
+    "notes": ""
+  },
+  {
+    "_id": {
+      "$oid": "e94b66ba427ec709306169ef"
+    },
+    "date": {
+      "$date": "2023-10-07T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "609664b703977f206d81399b"
+    },
+    "awayTeam": {
+      "$oid": "ea5c47f1d6496016794c5353"
+    },
+    "competition": {
+      "$oid": "9b90beda1fcb0296d8fe3a65"
+    },
+    "stadium": null,
+    "round": "Regular Season",
+    "score": {
+      "home": 6,
+      "away": 3
+    },
+    "goals": [
+      {
+        "player": {
+          "$oid": "c4b799030f11966a9afe0139"
+        },
+        "team": {
+          "$oid": "609664b703977f206d81399b"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "0bc1cbd8a20c0b78764d0c15"
+        },
+        "team": {
+          "$oid": "609664b703977f206d81399b"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "0ea17c73c7640e323a393f15"
+        },
+        "team": {
+          "$oid": "609664b703977f206d81399b"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "116a28589f78971b994f8f8d"
+        },
+        "team": {
+          "$oid": "609664b703977f206d81399b"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "b85790db5141f54bf2b5f10a"
+        },
+        "team": {
+          "$oid": "609664b703977f206d81399b"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "68562ba8d1a2646f6bf08fca"
+        },
+        "team": {
+          "$oid": "609664b703977f206d81399b"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      }
+    ],
+    "supportedTeam": {
+      "$oid": "609664b703977f206d81399b"
+    },
+    "neutralVenue": false,
+    "notes": ""
+  },
+  {
+    "_id": {
+      "$oid": "2096a6a632e2137336a09bab"
+    },
+    "date": {
+      "$date": "2023-10-25T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "awayTeam": {
+      "$oid": "2cd819cc0b7c8ffd38823f02"
+    },
+    "competition": {
+      "$oid": "8ee075fbd0de0b3cf95bb5dd"
+    },
+    "stadium": null,
+    "round": "Playoffs",
+    "score": {
+      "home": 0,
+      "away": 0
+    },
+    "goals": [],
+    "supportedTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "neutralVenue": false,
+    "notes": "Advanced 4-2 on Penalties",
+    "shootout": {
+      "home": 4,
+      "away": 2
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a7747d9e11e406921318df06"
+    },
+    "date": {
+      "$date": "2023-11-05T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "awayTeam": {
+      "$oid": "63f1a10de2ad352363069134"
+    },
+    "competition": {
+      "$oid": "8ee075fbd0de0b3cf95bb5dd"
+    },
+    "stadium": null,
+    "round": "Playoffs",
+    "score": {
+      "home": 2,
+      "away": 1
+    },
+    "goals": [
+      {
+        "player": {
+          "$oid": "14d058a07d2f5d2f18a9a8da"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "7af734b27b7dbb8bb1296980"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      }
+    ],
+    "supportedTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "neutralVenue": false,
+    "notes": ""
+  },
+  {
+    "_id": {
+      "$oid": "f266d8362e621c61a1d1db77"
+    },
+    "date": {
+      "$date": "2024-03-02T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "awayTeam": {
+      "$oid": "2c6dd1f2f972780dc1a32ba6"
+    },
+    "competition": {
+      "$oid": "8ee075fbd0de0b3cf95bb5dd"
+    },
+    "stadium": null,
+    "round": "Regular Season",
+    "score": {
+      "home": 1,
+      "away": 1
+    },
+    "goals": [
+      {
+        "player": {
+          "$oid": "8b9c8d82ad469ecbcdacb080"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      }
+    ],
+    "supportedTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "neutralVenue": false,
+    "notes": ""
+  },
+  {
+    "_id": {
+      "$oid": "9497fad962f5024a1b05242e"
+    },
+    "date": {
+      "$date": "2024-03-16T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "609664b703977f206d81399b"
+    },
+    "awayTeam": {
+      "$oid": "df213d5e61a2c7f9d52520b6"
+    },
+    "competition": {
+      "$oid": "9b90beda1fcb0296d8fe3a65"
+    },
+    "stadium": null,
+    "round": "Regular Season",
+    "score": {
+      "home": 5,
+      "away": 4
+    },
+    "goals": [
+      {
+        "player": {
+          "$oid": "aa8bcf34bad0b9725ffedcd7"
+        },
+        "team": {
+          "$oid": "609664b703977f206d81399b"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "b14ce8fc8f8003c3ab2d6be1"
+        },
+        "team": {
+          "$oid": "609664b703977f206d81399b"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "91a09d17b99ae2d798e6bfb9"
+        },
+        "team": {
+          "$oid": "609664b703977f206d81399b"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "45eb4ec0b6ac00273193b565"
+        },
+        "team": {
+          "$oid": "609664b703977f206d81399b"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "c7b5a666344a51c27010e5c7"
+        },
+        "team": {
+          "$oid": "609664b703977f206d81399b"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      }
+    ],
+    "supportedTeam": {
+      "$oid": "609664b703977f206d81399b"
+    },
+    "neutralVenue": false,
+    "notes": ""
+  },
+  {
+    "_id": {
+      "$oid": "95f44eef7f47742d90730186"
+    },
+    "date": {
+      "$date": "2024-03-23T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "awayTeam": {
+      "$oid": "5ac457ffb64a57529fbddd37"
+    },
+    "competition": {
+      "$oid": "8ee075fbd0de0b3cf95bb5dd"
+    },
+    "stadium": null,
+    "round": "Regular Season",
+    "score": {
+      "home": 2,
+      "away": 3
+    },
+    "goals": [
+      {
+        "player": {
+          "$oid": "2584a83fc769a668b2ba07d4"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "53e69014228a0ebdc3b1f4d8"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      }
+    ],
+    "supportedTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "neutralVenue": false,
+    "notes": ""
+  },
+  {
+    "_id": {
+      "$oid": "00cd7555bb2f17ae4bb7dd5d"
+    },
+    "date": {
+      "$date": "2024-03-30T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "609664b703977f206d81399b"
+    },
+    "awayTeam": {
+      "$oid": "24dba893bf1d699198c04690"
+    },
+    "competition": {
+      "$oid": "9b90beda1fcb0296d8fe3a65"
+    },
+    "stadium": null,
+    "round": "Regular Season",
+    "score": {
+      "home": 4,
+      "away": 2
+    },
+    "goals": [
+      {
+        "player": {
+          "$oid": "aa8bcf34bad0b9725ffedcd7"
+        },
+        "team": {
+          "$oid": "609664b703977f206d81399b"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "0ea17c73c7640e323a393f15"
+        },
+        "team": {
+          "$oid": "609664b703977f206d81399b"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "b17a7857eb5194dd1fa4fd27"
+        },
+        "team": {
+          "$oid": "609664b703977f206d81399b"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "91a09d17b99ae2d798e6bfb9"
+        },
+        "team": {
+          "$oid": "609664b703977f206d81399b"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      }
+    ],
+    "supportedTeam": {
+      "$oid": "609664b703977f206d81399b"
+    },
+    "neutralVenue": false,
+    "notes": ""
+  },
+  {
+    "_id": {
+      "$oid": "53e71fc40ed8c638df6dcc03"
+    },
+    "date": {
+      "$date": "2024-04-07T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "awayTeam": {
+      "$oid": "5536b635ce4b0637accdd1cd"
+    },
+    "competition": {
+      "$oid": "8ee075fbd0de0b3cf95bb5dd"
+    },
+    "stadium": null,
+    "round": "Regular Season",
+    "score": {
+      "home": 3,
+      "away": 3
+    },
+    "goals": [
+      {
+        "player": {
+          "$oid": "53e69014228a0ebdc3b1f4d8"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "53e69014228a0ebdc3b1f4d8"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "a102a7c9737bf859ae2c39a5"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      }
+    ],
+    "supportedTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "neutralVenue": false,
+    "notes": ""
+  },
+  {
+    "_id": {
+      "$oid": "6a705f6ef7abc217f29643fd"
+    },
+    "date": {
+      "$date": "2024-04-13T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "awayTeam": {
+      "$oid": "2591bd642fe113cbbbde3a91"
+    },
+    "competition": {
+      "$oid": "8ee075fbd0de0b3cf95bb5dd"
+    },
+    "stadium": {
+      "$oid": "a13a2f5953fc19595a160aee"
+    },
+    "round": "Regular Season",
+    "score": {
+      "home": 2,
+      "away": 3
+    },
+    "goals": [
+      {
+        "player": {
+          "$oid": "27f61660a22bca79133a89d5"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "27f61660a22bca79133a89d5"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      }
+    ],
+    "supportedTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "neutralVenue": false,
+    "notes": "Played at Arrowhead"
+  },
+  {
+    "_id": {
+      "$oid": "e8c40253b50e302739b58e40"
+    },
+    "date": {
+      "$date": "2024-04-20T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "awayTeam": {
+      "$oid": "63f1a10de2ad352363069134"
+    },
+    "competition": {
+      "$oid": "8ee075fbd0de0b3cf95bb5dd"
+    },
+    "stadium": null,
+    "round": "Regular Season",
+    "score": {
+      "home": 3,
+      "away": 3
+    },
+    "goals": [
+      {
+        "player": {
+          "$oid": "bafc890e4bf742e94ce698a8"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "7af734b27b7dbb8bb1296980"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "27f61660a22bca79133a89d5"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      }
+    ],
+    "supportedTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "neutralVenue": false,
+    "notes": ""
+  },
+  {
+    "_id": {
+      "$oid": "6b36d1c89ba02b64fa39b4d9"
+    },
+    "date": {
+      "$date": "2024-05-11T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "awayTeam": {
+      "$oid": "f047443638b1d42b63a39beb"
+    },
+    "competition": {
+      "$oid": "8ee075fbd0de0b3cf95bb5dd"
+    },
+    "stadium": null,
+    "round": "Regular Season",
+    "score": {
+      "home": 1,
+      "away": 2
+    },
+    "goals": [
+      {
+        "player": {
+          "$oid": "7af734b27b7dbb8bb1296980"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      }
+    ],
+    "supportedTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "neutralVenue": false,
+    "notes": ""
+  },
+  {
+    "_id": {
+      "$oid": "7fce5378de212d05df038bd7"
+    },
+    "date": {
+      "$date": "2024-05-12T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "609664b703977f206d81399b"
+    },
+    "awayTeam": {
+      "$oid": "fcc275aaa1c05dda09447a4a"
+    },
+    "competition": {
+      "$oid": "9b90beda1fcb0296d8fe3a65"
+    },
+    "stadium": null,
+    "round": "Regular Season",
+    "score": {
+      "home": 1,
+      "away": 0
+    },
+    "goals": [
+      {
+        "player": {
+          "$oid": "116a28589f78971b994f8f8d"
+        },
+        "team": {
+          "$oid": "609664b703977f206d81399b"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      }
+    ],
+    "supportedTeam": {
+      "$oid": "609664b703977f206d81399b"
+    },
+    "neutralVenue": false,
+    "notes": ""
+  },
+  {
+    "_id": {
+      "$oid": "fdc98869596524f091dcf24a"
+    },
+    "date": {
+      "$date": "2024-05-18T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "609664b703977f206d81399b"
+    },
+    "awayTeam": {
+      "$oid": "b34750212a815cac87c657e8"
+    },
+    "competition": {
+      "$oid": "9b90beda1fcb0296d8fe3a65"
+    },
+    "stadium": null,
+    "round": "Regular Season",
+    "score": {
+      "home": 3,
+      "away": 3
+    },
+    "goals": [
+      {
+        "player": {
+          "$oid": "0bc1cbd8a20c0b78764d0c15"
+        },
+        "team": {
+          "$oid": "609664b703977f206d81399b"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Penalty"
+      },
+      {
+        "player": {
+          "$oid": "1be9d755fb088423055b447c"
+        },
+        "team": {
+          "$oid": "609664b703977f206d81399b"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "ac2152175255217f78fe0c4f"
+        },
+        "team": {
+          "$oid": "609664b703977f206d81399b"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      }
+    ],
+    "supportedTeam": {
+      "$oid": "609664b703977f206d81399b"
+    },
+    "neutralVenue": false,
+    "notes": ""
+  },
+  {
+    "_id": {
+      "$oid": "3a0c4d75e33c65ee9d904122"
+    },
+    "date": {
+      "$date": "2024-05-29T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "awayTeam": {
+      "$oid": "3db6b2e290aca90c3188a894"
+    },
+    "competition": {
+      "$oid": "8ee075fbd0de0b3cf95bb5dd"
+    },
+    "stadium": null,
+    "round": "Regular Season",
+    "score": {
+      "home": 1,
+      "away": 2
+    },
+    "goals": [
+      {
+        "player": {
+          "$oid": "24d8075abaac01ebc8742de1"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      }
+    ],
+    "supportedTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "neutralVenue": false,
+    "notes": ""
+  },
+  {
+    "_id": {
+      "$oid": "4905474b123b07d5ff3e7aa9"
+    },
+    "date": {
+      "$date": "2024-06-19T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "awayTeam": {
+      "$oid": "0c72fefc9b04fcde9e58bdde"
+    },
+    "competition": {
+      "$oid": "8ee075fbd0de0b3cf95bb5dd"
+    },
+    "stadium": null,
+    "round": "Regular Season",
+    "score": {
+      "home": 3,
+      "away": 4
+    },
+    "goals": [
+      {
+        "player": {
+          "$oid": "bacb0eb37d7b29f2d554392c"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "53e69014228a0ebdc3b1f4d8"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "53e69014228a0ebdc3b1f4d8"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      }
+    ],
+    "supportedTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "neutralVenue": false,
+    "notes": ""
+  },
+  {
+    "_id": {
+      "$oid": "3d21aa743ed7cf96f0a75957"
+    },
+    "date": {
+      "$date": "2024-06-28T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "609664b703977f206d81399b"
+    },
+    "awayTeam": {
+      "$oid": "eabaa27d00e252ae98d91dcd"
+    },
+    "competition": {
+      "$oid": "9b90beda1fcb0296d8fe3a65"
+    },
+    "stadium": null,
+    "round": "Regular Season",
+    "score": {
+      "home": 2,
+      "away": 0
+    },
+    "goals": [
+      {
+        "player": {
+          "$oid": "b17a7857eb5194dd1fa4fd27"
+        },
+        "team": {
+          "$oid": "609664b703977f206d81399b"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "b17a7857eb5194dd1fa4fd27"
+        },
+        "team": {
+          "$oid": "609664b703977f206d81399b"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      }
+    ],
+    "supportedTeam": {
+      "$oid": "609664b703977f206d81399b"
+    },
+    "neutralVenue": false,
+    "notes": ""
+  },
+  {
+    "_id": {
+      "$oid": "e474004f5ffcf1def5f7361d"
+    },
+    "date": {
+      "$date": "2024-07-01T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "57c7cd4d9f9a15d0a562a05d"
+    },
+    "awayTeam": {
+      "$oid": "b51fa0a13b7ba9406573d737"
+    },
+    "competition": {
+      "$oid": "895fec2ebfdf8dc8915579c2"
+    },
+    "stadium": null,
+    "round": "Group Stage",
+    "score": {
+      "home": 0,
+      "away": 1
+    },
+    "goals": [],
+    "supportedTeam": {
+      "$oid": "57c7cd4d9f9a15d0a562a05d"
+    },
+    "neutralVenue": null,
+    "notes": "Original location: Kansas City, MO | Home/away designation not supplied; listed team stored first provisionally."
+  },
+  {
+    "_id": {
+      "$oid": "6bbe68ec9bd3aae4aceeba73"
+    },
+    "date": {
+      "$date": "2024-07-07T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "awayTeam": {
+      "$oid": "e272176cfef328b9ffe22f24"
+    },
+    "competition": {
+      "$oid": "8ee075fbd0de0b3cf95bb5dd"
+    },
+    "stadium": null,
+    "round": "Regular Season",
+    "score": {
+      "home": 3,
+      "away": 2
+    },
+    "goals": [
+      {
+        "player": {
+          "$oid": "53e69014228a0ebdc3b1f4d8"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "53e69014228a0ebdc3b1f4d8"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "af9c84987ef5094ab91c141f"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      }
+    ],
+    "supportedTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "neutralVenue": false,
+    "notes": ""
+  },
+  {
+    "_id": {
+      "$oid": "3ecec2be938ceb73406c09d1"
+    },
+    "date": {
+      "$date": "2024-07-10T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "awayTeam": {
+      "$oid": "e272176cfef328b9ffe22f24"
+    },
+    "competition": {
+      "$oid": "224d58f42d98d09d6c53bdc2"
+    },
+    "stadium": null,
+    "round": null,
+    "score": {
+      "home": 2,
+      "away": 1
+    },
+    "goals": [
+      {
+        "player": {
+          "$oid": "53e69014228a0ebdc3b1f4d8"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "a102a7c9737bf859ae2c39a5"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      }
+    ],
+    "supportedTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "neutralVenue": false,
+    "notes": ""
+  },
+  {
+    "_id": {
+      "$oid": "8e87ce63ed639ecc01d443a9"
+    },
+    "date": {
+      "$date": "2024-08-05T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "awayTeam": {
+      "$oid": "4cab466c60dc8d13b7c40c59"
+    },
+    "competition": {
+      "$oid": "d61bf65be1e112771ea4dfe1"
+    },
+    "stadium": null,
+    "round": null,
+    "score": {
+      "home": 1,
+      "away": 2
+    },
+    "goals": [
+      {
+        "player": {
+          "$oid": "bacb0eb37d7b29f2d554392c"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      }
+    ],
+    "supportedTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "neutralVenue": false,
+    "notes": ""
+  },
+  {
+    "_id": {
+      "$oid": "f8e1a3cedc136c7d1448ec22"
+    },
+    "date": {
+      "$date": "2024-08-24T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "awayTeam": {
+      "$oid": "31bf883e41a2898edef0c7d4"
+    },
+    "competition": {
+      "$oid": "8ee075fbd0de0b3cf95bb5dd"
+    },
+    "stadium": null,
+    "round": "Regular Season",
+    "score": {
+      "home": 3,
+      "away": 0
+    },
+    "goals": [
+      {
+        "player": {
+          "$oid": "2e46edcab9a25fe70cc20d19"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "8b9c8d82ad469ecbcdacb080"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "7af734b27b7dbb8bb1296980"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      }
+    ],
+    "supportedTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "neutralVenue": false,
+    "notes": ""
+  },
+  {
+    "_id": {
+      "$oid": "8d7cb266d6936abb7356f062"
+    },
+    "date": {
+      "$date": "2024-08-27T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "awayTeam": {
+      "$oid": "68807b11ba0a38446e0ae9fb"
+    },
+    "competition": {
+      "$oid": "224d58f42d98d09d6c53bdc2"
+    },
+    "stadium": null,
+    "round": null,
+    "score": {
+      "home": 2,
+      "away": 0
+    },
+    "goals": [
+      {
+        "player": {
+          "$oid": "b45cdd7aef9366216b08af96"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "a102a7c9737bf859ae2c39a5"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      }
+    ],
+    "supportedTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "neutralVenue": false,
+    "notes": ""
+  },
+  {
+    "_id": {
+      "$oid": "f5e1d8155963eb41c0e434e7"
+    },
+    "date": {
+      "$date": "2024-09-18T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "awayTeam": {
+      "$oid": "b2bd6b4ba9c7ff468e75ae6c"
+    },
+    "competition": {
+      "$oid": "8ee075fbd0de0b3cf95bb5dd"
+    },
+    "stadium": null,
+    "round": "Regular Season",
+    "score": {
+      "home": 4,
+      "away": 1
+    },
+    "goals": [
+      {
+        "player": {
+          "$oid": "bafc890e4bf742e94ce698a8"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "bafc890e4bf742e94ce698a8"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "27f61660a22bca79133a89d5"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "27f61660a22bca79133a89d5"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      }
+    ],
+    "supportedTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "neutralVenue": false,
+    "notes": ""
+  },
+  {
+    "_id": {
+      "$oid": "5f0b1e41ce741194bde7c6da"
+    },
+    "date": {
+      "$date": "2024-10-05T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "awayTeam": {
+      "$oid": "346dc459a087820c8075a05f"
+    },
+    "competition": {
+      "$oid": "8ee075fbd0de0b3cf95bb5dd"
+    },
+    "stadium": null,
+    "round": "Regular Season",
+    "score": {
+      "home": 0,
+      "away": 3
+    },
+    "goals": [],
+    "supportedTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "neutralVenue": false,
+    "notes": ""
+  },
+  {
+    "_id": {
+      "$oid": "21028839eadaf1522486e942"
+    },
+    "date": {
+      "$date": "2024-11-23T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "15906c495bb010d525dc678b"
+    },
+    "awayTeam": {
+      "$oid": "c99e08d236fcecd48bd87e98"
+    },
+    "competition": {
+      "$oid": "9b90beda1fcb0296d8fe3a65"
+    },
+    "stadium": {
+      "$oid": "0457aea1b0da222f4d3a270f"
+    },
+    "round": "Final",
+    "score": {
+      "home": 1,
+      "away": 0
+    },
+    "goals": [
+      {
+        "player": {
+          "$oid": "d03e6c66c9fbab0f3fcbe1cb"
+        },
+        "team": {
+          "$oid": "15906c495bb010d525dc678b"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      }
+    ],
+    "supportedTeam": null,
+    "neutralVenue": null,
+    "notes": "Original location: Kansas City, MO | Home/away designation not supplied; listed team stored first provisionally."
+  },
+  {
+    "_id": {
+      "$oid": "045b329b56104fd4a8726336"
+    },
+    "date": {
+      "$date": "2025-03-01T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "awayTeam": {
+      "$oid": "2cd819cc0b7c8ffd38823f02"
+    },
+    "competition": {
+      "$oid": "8ee075fbd0de0b3cf95bb5dd"
+    },
+    "stadium": null,
+    "round": "Regular Season",
+    "score": {
+      "home": 1,
+      "away": 2
+    },
+    "goals": [
+      {
+        "player": {
+          "$oid": "0912c19945c0c9865364a0f7"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Penalty"
+      }
+    ],
+    "supportedTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "neutralVenue": false,
+    "notes": ""
+  },
+  {
+    "_id": {
+      "$oid": "6a55fe46d674b253a33c3dba"
+    },
+    "date": {
+      "$date": "2025-03-15T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "609664b703977f206d81399b"
+    },
+    "awayTeam": {
+      "$oid": "df213d5e61a2c7f9d52520b6"
+    },
+    "competition": {
+      "$oid": "9b90beda1fcb0296d8fe3a65"
+    },
+    "stadium": null,
+    "round": "Regular Season",
+    "score": {
+      "home": 3,
+      "away": 1
+    },
+    "goals": [
+      {
+        "player": {
+          "$oid": "b17a7857eb5194dd1fa4fd27"
+        },
+        "team": {
+          "$oid": "609664b703977f206d81399b"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "1be9d755fb088423055b447c"
+        },
+        "team": {
+          "$oid": "609664b703977f206d81399b"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "116a28589f78971b994f8f8d"
+        },
+        "team": {
+          "$oid": "609664b703977f206d81399b"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      }
+    ],
+    "supportedTeam": {
+      "$oid": "609664b703977f206d81399b"
+    },
+    "neutralVenue": false,
+    "notes": ""
+  },
+  {
+    "_id": {
+      "$oid": "a4dc0d41ef8bf31fb20db3ef"
+    },
+    "date": {
+      "$date": "2025-03-22T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "awayTeam": {
+      "$oid": "346dc459a087820c8075a05f"
+    },
+    "competition": {
+      "$oid": "8ee075fbd0de0b3cf95bb5dd"
+    },
+    "stadium": null,
+    "round": "Regular Season",
+    "score": {
+      "home": 0,
+      "away": 2
+    },
+    "goals": [],
+    "supportedTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "neutralVenue": false,
+    "notes": ""
+  },
+  {
+    "_id": {
+      "$oid": "04b1650a72faebe5284e8fc2"
+    },
+    "date": {
+      "$date": "2025-03-29T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "609664b703977f206d81399b"
+    },
+    "awayTeam": {
+      "$oid": "6d866c21db109bb3eca72227"
+    },
+    "competition": {
+      "$oid": "9b90beda1fcb0296d8fe3a65"
+    },
+    "stadium": null,
+    "round": "Regular Season",
+    "score": {
+      "home": 3,
+      "away": 0
+    },
+    "goals": [
+      {
+        "player": {
+          "$oid": "b17a7857eb5194dd1fa4fd27"
+        },
+        "team": {
+          "$oid": "609664b703977f206d81399b"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "1be9d755fb088423055b447c"
+        },
+        "team": {
+          "$oid": "609664b703977f206d81399b"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "116a28589f78971b994f8f8d"
+        },
+        "team": {
+          "$oid": "609664b703977f206d81399b"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      }
+    ],
+    "supportedTeam": {
+      "$oid": "609664b703977f206d81399b"
+    },
+    "neutralVenue": false,
+    "notes": ""
+  },
+  {
+    "_id": {
+      "$oid": "3b41fe76325f41a57fa8ae9e"
+    },
+    "date": {
+      "$date": "2025-06-28T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "awayTeam": {
+      "$oid": "0c72fefc9b04fcde9e58bdde"
+    },
+    "competition": {
+      "$oid": "8ee075fbd0de0b3cf95bb5dd"
+    },
+    "stadium": null,
+    "round": "Regular Season",
+    "score": {
+      "home": 1,
+      "away": 1
+    },
+    "goals": [
+      {
+        "player": {
+          "$oid": "27f61660a22bca79133a89d5"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      }
+    ],
+    "supportedTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "neutralVenue": false,
+    "notes": ""
+  },
+  {
+    "_id": {
+      "$oid": "1798e430813004236d86917a"
+    },
+    "date": {
+      "$date": "2026-02-28T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "awayTeam": {
+      "$oid": "95c2467eb3c7cb6cd8178bd8"
+    },
+    "competition": {
+      "$oid": "8ee075fbd0de0b3cf95bb5dd"
+    },
+    "stadium": null,
+    "round": "Regular Season",
+    "score": {
+      "home": 2,
+      "away": 2
+    },
+    "goals": [
+      {
+        "player": {
+          "$oid": "0912c19945c0c9865364a0f7"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": 48,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "0912c19945c0c9865364a0f7"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": 72,
+        "stoppageTime": 0,
+        "type": "Regular"
+      }
+    ],
+    "supportedTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "neutralVenue": false,
+    "notes": ""
+  },
+  {
+    "_id": {
+      "$oid": "d0ee2fd8e53249116d4b4f47"
+    },
+    "date": {
+      "$date": "2026-03-14T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "609664b703977f206d81399b"
+    },
+    "awayTeam": {
+      "$oid": "6d866c21db109bb3eca72227"
+    },
+    "competition": {
+      "$oid": "9b90beda1fcb0296d8fe3a65"
+    },
+    "stadium": null,
+    "round": "Regular Season",
+    "score": {
+      "home": 2,
+      "away": 1
+    },
+    "goals": [
+      {
+        "player": {
+          "$oid": "30382dd7257ce470ad410384"
+        },
+        "team": {
+          "$oid": "609664b703977f206d81399b"
+        },
+        "assist": null,
+        "minute": 57,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "324e3747fc96d19217f44f7c"
+        },
+        "team": {
+          "$oid": "609664b703977f206d81399b"
+        },
+        "assist": null,
+        "minute": 69,
+        "stoppageTime": 0,
+        "type": "Regular"
+      }
+    ],
+    "supportedTeam": {
+      "$oid": "609664b703977f206d81399b"
+    },
+    "neutralVenue": false,
+    "notes": ""
+  },
+  {
+    "_id": {
+      "$oid": "323157a2ca77e0ccb6f7f77b"
+    },
+    "date": {
+      "$date": "2026-04-04T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "609664b703977f206d81399b"
+    },
+    "awayTeam": {
+      "$oid": "555cbb6e6bfb8bc7eaa65322"
+    },
+    "competition": {
+      "$oid": "9b90beda1fcb0296d8fe3a65"
+    },
+    "stadium": null,
+    "round": "Regular Season",
+    "score": {
+      "home": 2,
+      "away": 1
+    },
+    "goals": [
+      {
+        "player": {
+          "$oid": "116a28589f78971b994f8f8d"
+        },
+        "team": {
+          "$oid": "609664b703977f206d81399b"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "1be9d755fb088423055b447c"
+        },
+        "team": {
+          "$oid": "609664b703977f206d81399b"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      }
+    ],
+    "supportedTeam": {
+      "$oid": "609664b703977f206d81399b"
+    },
+    "neutralVenue": false,
+    "notes": ""
+  },
+  {
+    "_id": {
+      "$oid": "9d4e18f92add16aef86c9938"
+    },
+    "date": {
+      "$date": "2026-05-10T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "609664b703977f206d81399b"
+    },
+    "awayTeam": {
+      "$oid": "6b9cf0d33213e148bc27c7e1"
+    },
+    "competition": {
+      "$oid": "9b90beda1fcb0296d8fe3a65"
+    },
+    "stadium": null,
+    "round": "Regular Season",
+    "score": {
+      "home": 3,
+      "away": 0
+    },
+    "goals": [
+      {
+        "player": {
+          "$oid": "b17a7857eb5194dd1fa4fd27"
+        },
+        "team": {
+          "$oid": "609664b703977f206d81399b"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "b17a7857eb5194dd1fa4fd27"
+        },
+        "team": {
+          "$oid": "609664b703977f206d81399b"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "b17a7857eb5194dd1fa4fd27"
+        },
+        "team": {
+          "$oid": "609664b703977f206d81399b"
+        },
+        "assist": null,
+        "minute": null,
+        "stoppageTime": 0,
+        "type": "Regular"
+      }
+    ],
+    "supportedTeam": {
+      "$oid": "609664b703977f206d81399b"
+    },
+    "neutralVenue": false,
+    "notes": ""
+  },
+  {
+    "_id": {
+      "$oid": "1a4701027a2a6f0960c21a8d"
+    },
+    "date": {
+      "$date": "2026-07-22T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "awayTeam": {
+      "$oid": "b10277e4d6bad040e59f0430"
+    },
+    "competition": {
+      "$oid": "8ee075fbd0de0b3cf95bb5dd"
+    },
+    "stadium": null,
+    "round": "Regular Season",
+    "score": {
+      "home": 2,
+      "away": 1
+    },
+    "goals": [
+      {
+        "player": {
+          "$oid": "0912c19945c0c9865364a0f7"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": 28,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "637b0cf31835aff83712283a"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": 54,
+        "stoppageTime": 0,
+        "type": "Regular"
+      }
+    ],
+    "supportedTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "neutralVenue": false,
+    "notes": ""
+  },
+  {
+    "_id": {
+      "$oid": "98c99d40e73395c96dcb9540"
+    },
+    "date": {
+      "$date": "2026-08-01T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "609664b703977f206d81399b"
+    },
+    "awayTeam": {
+      "$oid": "24dba893bf1d699198c04690"
+    },
+    "competition": {
+      "$oid": "9b90beda1fcb0296d8fe3a65"
+    },
+    "stadium": null,
+    "round": "Regular Season",
+    "score": {
+      "home": 1,
+      "away": 1
+    },
+    "goals": [
+      {
+        "player": {
+          "$oid": "087a7d714151c7474b169dee"
+        },
+        "team": {
+          "$oid": "609664b703977f206d81399b"
+        },
+        "assist": {
+          "$oid": "e7c4d007312ef172a8a2098c"
+        },
+        "minute": 26,
+        "stoppageTime": 0,
+        "type": "Regular"
+      }
+    ],
+    "supportedTeam": {
+      "$oid": "609664b703977f206d81399b"
+    },
+    "neutralVenue": false,
+    "notes": ""
+  },
+  {
+    "_id": {
+      "$oid": "ea8e563b267889cc53b84d02"
+    },
+    "date": {
+      "$date": "2026-08-22T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "609664b703977f206d81399b"
+    },
+    "awayTeam": {
+      "$oid": "39ddc086d9cea58126014e80"
+    },
+    "competition": {
+      "$oid": "9b90beda1fcb0296d8fe3a65"
+    },
+    "stadium": null,
+    "round": "Regular Season",
+    "score": {
+      "home": 1,
+      "away": 1
+    },
+    "goals": [
+      {
+        "player": {
+          "$oid": "116a28589f78971b994f8f8d"
+        },
+        "team": {
+          "$oid": "609664b703977f206d81399b"
+        },
+        "assist": null,
+        "minute": 51,
+        "stoppageTime": 0,
+        "type": "Regular"
+      }
+    ],
+    "supportedTeam": {
+      "$oid": "609664b703977f206d81399b"
+    },
+    "neutralVenue": false,
+    "notes": ""
+  },
+  {
+    "_id": {
+      "$oid": "49f4101f75b51df34cd4af2e"
+    },
+    "date": {
+      "$date": "2026-09-12T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "awayTeam": {
+      "$oid": "346dc459a087820c8075a05f"
+    },
+    "competition": {
+      "$oid": "8ee075fbd0de0b3cf95bb5dd"
+    },
+    "stadium": null,
+    "round": "Regular Season",
+    "score": {
+      "home": 3,
+      "away": 1
+    },
+    "goals": [
+      {
+        "player": {
+          "$oid": "7ff905b2552e3ca15b879509"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": {
+          "$oid": "04009ae1c865ef69aaa8498e"
+        },
+        "minute": 18,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "5a3ef090d84942b0aacf3256"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": 31,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "43aa716f4f71309cc4d8a738"
+        },
+        "team": {
+          "$oid": "5f9c5d8312c80228e6021c17"
+        },
+        "assist": null,
+        "minute": 71,
+        "stoppageTime": 0,
+        "type": "Regular"
+      }
+    ],
+    "supportedTeam": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "neutralVenue": false,
+    "notes": ""
+  },
+  {
+    "_id": {
+      "$oid": "63af9c4bc512f52a7dbcf04d"
+    },
+    "date": {
+      "$date": "2026-10-25T00:00:00.000Z"
+    },
+    "homeTeam": {
+      "$oid": "609664b703977f206d81399b"
+    },
+    "awayTeam": {
+      "$oid": "c99e08d236fcecd48bd87e98"
+    },
+    "competition": {
+      "$oid": "9b90beda1fcb0296d8fe3a65"
+    },
+    "stadium": null,
+    "round": "Regular Season",
+    "score": {
+      "home": 2,
+      "away": 1
+    },
+    "goals": [
+      {
+        "player": {
+          "$oid": "0bc1cbd8a20c0b78764d0c15"
+        },
+        "team": {
+          "$oid": "609664b703977f206d81399b"
+        },
+        "assist": null,
+        "minute": 14,
+        "stoppageTime": 0,
+        "type": "Regular"
+      },
+      {
+        "player": {
+          "$oid": "aa8bcf34bad0b9725ffedcd7"
+        },
+        "team": {
+          "$oid": "609664b703977f206d81399b"
+        },
+        "assist": {
+          "$oid": "30382dd7257ce470ad410384"
+        },
+        "minute": 17,
+        "stoppageTime": 0,
+        "type": "Regular"
+      }
+    ],
+    "supportedTeam": {
+      "$oid": "609664b703977f206d81399b"
+    },
+    "neutralVenue": false,
+    "notes": ""
+  }
+]

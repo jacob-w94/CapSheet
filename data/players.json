@@ -1,0 +1,716 @@
+[
+  {
+    "_id": {
+      "$oid": "ab5f63d5ca388476f11a447e"
+    },
+    "name": "Megan Rapinoe",
+    "gender": "Women"
+  },
+  {
+    "_id": {
+      "$oid": "3748727e1ea59c42fd1a06a8"
+    },
+    "name": "Christen Press",
+    "gender": "Women"
+  },
+  {
+    "_id": {
+      "$oid": "0d8e8696e87cf819ffb57737"
+    },
+    "name": "Michael Bradley",
+    "gender": "Men"
+  },
+  {
+    "_id": {
+      "$oid": "e3b422229943192bde9b6a22"
+    },
+    "name": "Crystal Dunn",
+    "gender": "Women"
+  },
+  {
+    "_id": {
+      "$oid": "4bdf66343852769fc67853fd"
+    },
+    "name": "Mallory Pugh",
+    "gender": "Women"
+  },
+  {
+    "_id": {
+      "$oid": "5d5cc685d0decaed50f541da"
+    },
+    "name": "Carli Lloyd",
+    "gender": "Women"
+  },
+  {
+    "_id": {
+      "$oid": "bb57a0fd126613f20fb4a82d"
+    },
+    "name": "Bobby Wood",
+    "gender": "Men"
+  },
+  {
+    "_id": {
+      "$oid": "5dac8af49c0014921b6be7ba"
+    },
+    "name": "Dom Dwyer",
+    "gender": "Men"
+  },
+  {
+    "_id": {
+      "$oid": "b8de6a961a554cb15f0bd375"
+    },
+    "name": "Omar Gonzalez",
+    "gender": "Men"
+  },
+  {
+    "_id": {
+      "$oid": "e7c6b32e605a6a8a75d13b79"
+    },
+    "name": "Jordan Morris",
+    "gender": "Men"
+  },
+  {
+    "_id": {
+      "$oid": "7ed542c0a03f323937c9557a"
+    },
+    "name": "Joe Corona",
+    "gender": "Men"
+  },
+  {
+    "_id": {
+      "$oid": "b823825a1fb2f8388ded2564"
+    },
+    "name": "Kelyn Rowe",
+    "gender": "Men"
+  },
+  {
+    "_id": {
+      "$oid": "d5a899552ca1deefd6c5f68a"
+    },
+    "name": "Matt Miazga",
+    "gender": "Men"
+  },
+  {
+    "_id": {
+      "$oid": "62a78e7b959cc384ab829fd1"
+    },
+    "name": "Eric Lichaj",
+    "gender": "Men"
+  },
+  {
+    "_id": {
+      "$oid": "8610f25cad748a1f319a7607"
+    },
+    "name": "Jozy Altidore",
+    "gender": "Men"
+  },
+  {
+    "_id": {
+      "$oid": "9431811697b704771714475d"
+    },
+    "name": "Clint Dempsey",
+    "gender": "Men"
+  },
+  {
+    "_id": {
+      "$oid": "e63f75e6371572c89109a4df"
+    },
+    "name": "Alex Morgan",
+    "gender": "Women"
+  },
+  {
+    "_id": {
+      "$oid": "68985adb36287f8e93b34010"
+    },
+    "name": "Tyler Adams",
+    "gender": "Men"
+  },
+  {
+    "_id": {
+      "$oid": "cabbbb9cbb9515c84cccdc47"
+    },
+    "name": "Gyasi Zardes",
+    "gender": "Men"
+  },
+  {
+    "_id": {
+      "$oid": "78573f827f4dbc680d1f8ed8"
+    },
+    "name": "Tobin Heath",
+    "gender": "Women"
+  },
+  {
+    "_id": {
+      "$oid": "2b38afc553fb365d59f8c2cf"
+    },
+    "name": "Rose Lavelle",
+    "gender": "Women"
+  },
+  {
+    "_id": {
+      "$oid": "54368affc5ce8b899011feaf"
+    },
+    "name": "Samantha Mewis",
+    "gender": "Women"
+  },
+  {
+    "_id": {
+      "$oid": "78468426c6af5520b67ec520"
+    },
+    "name": "Aaron Long",
+    "gender": "Men"
+  },
+  {
+    "_id": {
+      "$oid": "193b7c802b45c54954d7343c"
+    },
+    "name": "Christian Pulisic",
+    "gender": "Men"
+  },
+  {
+    "_id": {
+      "$oid": "a73176213c2dcccd49bba639"
+    },
+    "name": "Paul Arriola",
+    "gender": "Men"
+  },
+  {
+    "_id": {
+      "$oid": "459badf5eb4f4f018fbb2069"
+    },
+    "name": "Weston McKennie",
+    "gender": "Men"
+  },
+  {
+    "_id": {
+      "$oid": "297b3a6bf804b5a5cddb8bd2"
+    },
+    "name": "Sam Vines",
+    "gender": "Men"
+  },
+  {
+    "_id": {
+      "$oid": "cfdfd47575b8a3cb22340ad5"
+    },
+    "name": "Daryl Dike",
+    "gender": "Men"
+  },
+  {
+    "_id": {
+      "$oid": "1c5665e2ba0f45df39c8fa6b"
+    },
+    "name": "Wesley Camille",
+    "gender": "Men"
+  },
+  {
+    "_id": {
+      "$oid": "d7fa0bb0b807e854d46f1d2a"
+    },
+    "name": "Miles Robinson",
+    "gender": "Men"
+  },
+  {
+    "_id": {
+      "$oid": "ad4d49a603463de11f2599bc"
+    },
+    "name": "Nicholas Gioacchini",
+    "gender": "Men"
+  },
+  {
+    "_id": {
+      "$oid": "e2ad45e0c2e05450f8e954f9"
+    },
+    "name": "Shaq Moore",
+    "gender": "Men"
+  },
+  {
+    "_id": {
+      "$oid": "18449ad58d2fae7243ed2c34"
+    },
+    "name": "Brenden Aaronson",
+    "gender": "Men"
+  },
+  {
+    "_id": {
+      "$oid": "388c8ed98433523ba44f5245"
+    },
+    "name": "Sophia Smith",
+    "gender": "Women"
+  },
+  {
+    "_id": {
+      "$oid": "d5dafe8ad60f2f85d47ea63d"
+    },
+    "name": "Lindsey Horan",
+    "gender": "Women"
+  },
+  {
+    "_id": {
+      "$oid": "cc7cbf12d3eeeb70125c94f4"
+    },
+    "name": "Djordje Mihailovic",
+    "gender": "Men"
+  },
+  {
+    "_id": {
+      "$oid": "b7f1af05e93cf7e7f5b456f8"
+    },
+    "name": "Bryan Reynolds",
+    "gender": "Men"
+  },
+  {
+    "_id": {
+      "$oid": "d112bd4247986c2b57083c33"
+    },
+    "name": "Jesus Ferreira",
+    "gender": "Men"
+  },
+  {
+    "_id": {
+      "$oid": "2e46edcab9a25fe70cc20d19"
+    },
+    "name": "Brad Davis",
+    "gender": "Men"
+  },
+  {
+    "_id": {
+      "$oid": "e8ffc2542fa5279deac50c48"
+    },
+    "name": "Jacob Peterson",
+    "gender": "Men"
+  },
+  {
+    "_id": {
+      "$oid": "bed466d9b4cccde789978c7d"
+    },
+    "name": "Benny Feilhaber",
+    "gender": "Men"
+  },
+  {
+    "_id": {
+      "$oid": "8deeefabb620252daea2450f"
+    },
+    "name": "David Bingham",
+    "gender": "Men"
+  },
+  {
+    "_id": {
+      "$oid": "a1f27cefe32e490e0efdff29"
+    },
+    "name": "Gerso Fernandes",
+    "gender": "Men"
+  },
+  {
+    "_id": {
+      "$oid": "301bef25381d03fe97a14a61"
+    },
+    "name": "Ike Opara",
+    "gender": "Men"
+  },
+  {
+    "_id": {
+      "$oid": "7ce55824da972fe3ff0daaa2"
+    },
+    "name": "Jimmy Medranda",
+    "gender": "Men"
+  },
+  {
+    "_id": {
+      "$oid": "d8388155b2d639fdb7fa91fc"
+    },
+    "name": "Saad Abdul-Salaam",
+    "gender": "Men"
+  },
+  {
+    "_id": {
+      "$oid": "7af734b27b7dbb8bb1296980"
+    },
+    "name": "Daniel Salloi",
+    "gender": "Men"
+  },
+  {
+    "_id": {
+      "$oid": "65ce92ea324ab3e142b34757"
+    },
+    "name": "Diego Rubio",
+    "gender": "Men"
+  },
+  {
+    "_id": {
+      "$oid": "fa6089f1893730841e05f1b6"
+    },
+    "name": "Khiry Shelton",
+    "gender": "Men"
+  },
+  {
+    "_id": {
+      "$oid": "18b5f24e8e13308727c8a11d"
+    },
+    "name": "Ilie Sanchez",
+    "gender": "Men"
+  },
+  {
+    "_id": {
+      "$oid": "40ee79e0ac0cf703c2cf77bc"
+    },
+    "name": "Erik Hurtado",
+    "gender": "Men"
+  },
+  {
+    "_id": {
+      "$oid": "78a0cf16afc31f9b6a543c61"
+    },
+    "name": "Tommy Smith",
+    "gender": "Men"
+  },
+  {
+    "_id": {
+      "$oid": "bafc890e4bf742e94ce698a8"
+    },
+    "name": "Alan Pulido",
+    "gender": "Men"
+  },
+  {
+    "_id": {
+      "$oid": "0b2069515a53fc669455d30f"
+    },
+    "name": "Roger Espinoza",
+    "gender": "Men"
+  },
+  {
+    "_id": {
+      "$oid": "12aa4a9d3ce2c32a7cddc32b"
+    },
+    "name": "Gadi Kinda",
+    "gender": "Men"
+  },
+  {
+    "_id": {
+      "$oid": "29246be52fbdf6b35a9d8c35"
+    },
+    "name": "Felipe Hernandez",
+    "gender": "Men"
+  },
+  {
+    "_id": {
+      "$oid": "b45cdd7aef9366216b08af96"
+    },
+    "name": "Johnny Russell",
+    "gender": "Men"
+  },
+  {
+    "_id": {
+      "$oid": "233a939d606d2566837870b6"
+    },
+    "name": "Jose Mauri",
+    "gender": "Men"
+  },
+  {
+    "_id": {
+      "$oid": "5dcadebd6af92ca289e6ed5f"
+    },
+    "name": "Cameron Duke",
+    "gender": "Men"
+  },
+  {
+    "_id": {
+      "$oid": "8305f5de526c0001f981b44d"
+    },
+    "name": "Nicolas Isimat-Marin",
+    "gender": "Men"
+  },
+  {
+    "_id": {
+      "$oid": "517939a76e674201c73189a5"
+    },
+    "name": "Graham Zusi",
+    "gender": "Men"
+  },
+  {
+    "_id": {
+      "$oid": "8b9c8d82ad469ecbcdacb080"
+    },
+    "name": "Remi Walter",
+    "gender": "Men"
+  },
+  {
+    "_id": {
+      "$oid": "3e5706a5efdeb83825606598"
+    },
+    "name": "Nikola Vujnovic",
+    "gender": "Men"
+  },
+  {
+    "_id": {
+      "$oid": "24d8075abaac01ebc8742de1"
+    },
+    "name": "Marinos Tzionis",
+    "gender": "Men"
+  },
+  {
+    "_id": {
+      "$oid": "3a0dde8498fd5d4dba429e9b"
+    },
+    "name": "Edwin Cerrillo",
+    "gender": "Men"
+  },
+  {
+    "_id": {
+      "$oid": "2efc17e840a0336be6f72447"
+    },
+    "name": "Kortne Ford",
+    "gender": "Men"
+  },
+  {
+    "_id": {
+      "$oid": "27f61660a22bca79133a89d5"
+    },
+    "name": "Erik Thommy",
+    "gender": "Men"
+  },
+  {
+    "_id": {
+      "$oid": "53e69014228a0ebdc3b1f4d8"
+    },
+    "name": "William Agada",
+    "gender": "Men"
+  },
+  {
+    "_id": {
+      "$oid": "0232ec2612b46c5c9a277fd8"
+    },
+    "name": "Andreu Fontas",
+    "gender": "Men"
+  },
+  {
+    "_id": {
+      "$oid": "14d058a07d2f5d2f18a9a8da"
+    },
+    "name": "Logan Ndembe",
+    "gender": "Men"
+  },
+  {
+    "_id": {
+      "$oid": "2584a83fc769a668b2ba07d4"
+    },
+    "name": "Nemanja Radoja",
+    "gender": "Men"
+  },
+  {
+    "_id": {
+      "$oid": "a102a7c9737bf859ae2c39a5"
+    },
+    "name": "Dany Rosero",
+    "gender": "Men"
+  },
+  {
+    "_id": {
+      "$oid": "bacb0eb37d7b29f2d554392c"
+    },
+    "name": "Stephen Afrifa",
+    "gender": "Men"
+  },
+  {
+    "_id": {
+      "$oid": "af9c84987ef5094ab91c141f"
+    },
+    "name": "Memo Rodriguez",
+    "gender": "Men"
+  },
+  {
+    "_id": {
+      "$oid": "0912c19945c0c9865364a0f7"
+    },
+    "name": "Dejan Joveljic",
+    "gender": "Men"
+  },
+  {
+    "_id": {
+      "$oid": "637b0cf31835aff83712283a"
+    },
+    "name": "Manu Garcia",
+    "gender": "Men"
+  },
+  {
+    "_id": {
+      "$oid": "7ff905b2552e3ca15b879509"
+    },
+    "name": "Andre Luiz",
+    "gender": "Men"
+  },
+  {
+    "_id": {
+      "$oid": "04009ae1c865ef69aaa8498e"
+    },
+    "name": "Justin Reynolds",
+    "gender": "Men"
+  },
+  {
+    "_id": {
+      "$oid": "5a3ef090d84942b0aacf3256"
+    },
+    "name": "Taylor Calheira",
+    "gender": "Men"
+  },
+  {
+    "_id": {
+      "$oid": "43aa716f4f71309cc4d8a738"
+    },
+    "name": "Jacob Bartlett",
+    "gender": "Men"
+  },
+  {
+    "_id": {
+      "$oid": "45eb4ec0b6ac00273193b565"
+    },
+    "name": "Kristen Hamilton",
+    "gender": "Women"
+  },
+  {
+    "_id": {
+      "$oid": "8efa3f0b9db8bca5ec99b933"
+    },
+    "name": "Victoria Pickett",
+    "gender": "Women"
+  },
+  {
+    "_id": {
+      "$oid": "dc5609490eaf09adbc1c5283"
+    },
+    "name": "Alex Loera",
+    "gender": "Women"
+  },
+  {
+    "_id": {
+      "$oid": "0bc1cbd8a20c0b78764d0c15"
+    },
+    "name": "Lo'eau LaBonta",
+    "gender": "Women"
+  },
+  {
+    "_id": {
+      "$oid": "b85790db5141f54bf2b5f10a"
+    },
+    "name": "Cece Kizer",
+    "gender": "Women"
+  },
+  {
+    "_id": {
+      "$oid": "86b43ddba66be3ddcd01b120"
+    },
+    "name": "Claire Lavogez",
+    "gender": "Women"
+  },
+  {
+    "_id": {
+      "$oid": "116a28589f78971b994f8f8d"
+    },
+    "name": "Debinha",
+    "gender": "Women"
+  },
+  {
+    "_id": {
+      "$oid": "aa8bcf34bad0b9725ffedcd7"
+    },
+    "name": "Vanessa DiBernardo",
+    "gender": "Women"
+  },
+  {
+    "_id": {
+      "$oid": "c4b799030f11966a9afe0139"
+    },
+    "name": "Amy Rodriguez",
+    "gender": "Women"
+  },
+  {
+    "_id": {
+      "$oid": "0ea17c73c7640e323a393f15"
+    },
+    "name": "Alexa Spaanstra",
+    "gender": "Women"
+  },
+  {
+    "_id": {
+      "$oid": "68562ba8d1a2646f6bf08fca"
+    },
+    "name": "Mimmi Larsson",
+    "gender": "Women"
+  },
+  {
+    "_id": {
+      "$oid": "b14ce8fc8f8003c3ab2d6be1"
+    },
+    "name": "Morgan Wheeler",
+    "gender": "Women"
+  },
+  {
+    "_id": {
+      "$oid": "91a09d17b99ae2d798e6bfb9"
+    },
+    "name": "Beatriz Zaneratto",
+    "gender": "Women"
+  },
+  {
+    "_id": {
+      "$oid": "c7b5a666344a51c27010e5c7"
+    },
+    "name": "Alex Pfeiffer",
+    "gender": "Women"
+  },
+  {
+    "_id": {
+      "$oid": "b17a7857eb5194dd1fa4fd27"
+    },
+    "name": "Temwa Chawinga",
+    "gender": "Women"
+  },
+  {
+    "_id": {
+      "$oid": "1be9d755fb088423055b447c"
+    },
+    "name": "Michelle Cooper",
+    "gender": "Women"
+  },
+  {
+    "_id": {
+      "$oid": "ac2152175255217f78fe0c4f"
+    },
+    "name": "Gabby Robinson",
+    "gender": "Women"
+  },
+  {
+    "_id": {
+      "$oid": "30382dd7257ce470ad410384"
+    },
+    "name": "Croix Bethune",
+    "gender": "Women"
+  },
+  {
+    "_id": {
+      "$oid": "324e3747fc96d19217f44f7c"
+    },
+    "name": "Ally Sentnor",
+    "gender": "Women"
+  },
+  {
+    "_id": {
+      "$oid": "087a7d714151c7474b169dee"
+    },
+    "name": "Haley Hopkins",
+    "gender": "Women"
+  },
+  {
+    "_id": {
+      "$oid": "e7c4d007312ef172a8a2098c"
+    },
+    "name": "Izzy Rodriguez",
+    "gender": "Women"
+  },
+  {
+    "_id": {
+      "$oid": "d03e6c66c9fbab0f3fcbe1cb"
+    },
+    "name": "Barbra Banda",
+    "gender": "Women"
+  }
+]

@@ -1,0 +1,19 @@
+[
+  {
+    "_id": {
+      "$oid": "a13a2f5953fc19595a160aee"
+    },
+    "name": "Arrowhead Stadium"
+  },
+  {
+    "_id": {
+      "$oid": "0457aea1b0da222f4d3a270f"
+    },
+    "name": "CPKC Stadium",
+    "location": {
+      "city": "Kansas City",
+      "state": "MO",
+      "country": "United States"
+    }
+  }
+]

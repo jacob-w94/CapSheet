@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cap Sheet | Match History</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="brand">CAP<span>SHEET</span></div>
+
+      <nav>
+        <a href="/" class="active">Match History</a>
+      </nav>
+    </header>
+
+    <main class="container">
+      <div class="page-header">
+        <h1>Match History</h1>
+        <p>Every match. Every stadium. Every memory.</p>
+      </div>
+
+      <section class="stats-grid">
+        <div class="stat-card">
+          <span>Matches Attended</span>
+          <strong id="totalMatches">0</strong>
+        </div>
+
+        <div class="stat-card">
+          <span>Wins</span>
+          <strong id="totalWins" class="win">0</strong>
+        </div>
+
+        <div class="stat-card">
+          <span>Draws</span>
+          <strong id="totalDraws" class="draw">0</strong>
+        </div>
+
+        <div class="stat-card">
+          <span>Losses</span>
+          <strong id="totalLosses" class="loss">0</strong>
+        </div>
+
+        <div class="stat-card">
+          <span>Stadiums Visited</span>
+          <strong id="totalStadiums">0</strong>
+        </div>
+
+        <div class="stat-card">
+          <span>Goals Witnessed</span>
+          <strong id="totalGoals">0</strong>
+        </div>
+      </section>
+
+      <section class="report">
+        <div class="report-header">
+          <h2>Attended Matches</h2>
+          <span id="recordCount"></span>
+        </div>
+
+        <div class="filters">
+          <input
+            type="search"
+            id="searchInput"
+            placeholder="Search matches..."
+          />
+
+          <select id="teamFilter">
+            <option value="">All Teams</option>
+          </select>
+
+          <select id="yearFilter">
+            <option value="">All Years</option>
+          </select>
+
+          <select id="competitionFilter">
+            <option value="">All Competitions</option>
+          </select>
+
+          <select id="stadiumFilter">
+            <option value="">All Stadiums</option>
+          </select>
+
+          <button id="clearFilters">Clear Filters</button>
+        </div>
+
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>Date</th>
+                <th>Home Team</th>
+                <th>Score</th>
+                <th>Away Team</th>
+                <th>Competition</th>
+                <th>Stadium</th>
+                <th>Result</th>
+              </tr>
+            </thead>
+
+            <tbody id="matchTable">
+              <tr>
+                <td colspan="7">Loading matches...</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

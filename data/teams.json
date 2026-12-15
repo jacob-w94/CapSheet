@@ -1,0 +1,538 @@
+[
+  {
+    "_id": {
+      "$oid": "eae0bc34cff97159ffe0a377"
+    },
+    "name": "United States",
+    "gender": "Women",
+    "type": "National"
+  },
+  {
+    "_id": {
+      "$oid": "86865d3ec3d93d51ffe61540"
+    },
+    "name": "Australia",
+    "gender": "Women",
+    "type": "National"
+  },
+  {
+    "_id": {
+      "$oid": "705aa9ed523297662068d6d8"
+    },
+    "name": "Sweden",
+    "gender": "Women",
+    "type": "National"
+  },
+  {
+    "_id": {
+      "$oid": "57c7cd4d9f9a15d0a562a05d"
+    },
+    "name": "United States",
+    "gender": "Men",
+    "type": "National"
+  },
+  {
+    "_id": {
+      "$oid": "0d1f1ea4a27a8442c477f26b"
+    },
+    "name": "Panama",
+    "gender": "Men",
+    "type": "National"
+  },
+  {
+    "_id": {
+      "$oid": "f55c4ceee77b5ab705185e88"
+    },
+    "name": "Costa Rica",
+    "gender": "Women",
+    "type": "National"
+  },
+  {
+    "_id": {
+      "$oid": "e7ff2d4b2163af3d1943d8b5"
+    },
+    "name": "Mexico",
+    "gender": "Men",
+    "type": "National"
+  },
+  {
+    "_id": {
+      "$oid": "c223c7317e7a0b695881e749"
+    },
+    "name": "Martinique",
+    "gender": "Men",
+    "type": "National"
+  },
+  {
+    "_id": {
+      "$oid": "b80452bd75e7f66aa1f55802"
+    },
+    "name": "Nicaragua",
+    "gender": "Men",
+    "type": "National"
+  },
+  {
+    "_id": {
+      "$oid": "ddcce20074382bd4475c764d"
+    },
+    "name": "El Salvador",
+    "gender": "Men",
+    "type": "National"
+  },
+  {
+    "_id": {
+      "$oid": "aae4a808bc4eb63845212c9e"
+    },
+    "name": "Costa Rica",
+    "gender": "Men",
+    "type": "National"
+  },
+  {
+    "_id": {
+      "$oid": "fc3fd0c6f7af3ba123e6cd61"
+    },
+    "name": "Japan",
+    "gender": "Women",
+    "type": "National"
+  },
+  {
+    "_id": {
+      "$oid": "72d04f7a0c3d5e0e67e618b9"
+    },
+    "name": "Ecuador",
+    "gender": "Men",
+    "type": "National"
+  },
+  {
+    "_id": {
+      "$oid": "5af893e4f5bfa347ba57b06c"
+    },
+    "name": "New Zealand",
+    "gender": "Women",
+    "type": "National"
+  },
+  {
+    "_id": {
+      "$oid": "0ef5a3ccc1f7eb111c4d8212"
+    },
+    "name": "Trinidad & Tobago",
+    "gender": "Men",
+    "type": "National"
+  },
+  {
+    "_id": {
+      "$oid": "eb2166353fefd54fbc5ba1d3"
+    },
+    "name": "Curaçao",
+    "gender": "Men",
+    "type": "National"
+  },
+  {
+    "_id": {
+      "$oid": "274f23723aab0e994927840f"
+    },
+    "name": "Jamaica",
+    "gender": "Men",
+    "type": "National"
+  },
+  {
+    "_id": {
+      "$oid": "5b2483664eb1e6a0d4ef238f"
+    },
+    "name": "South Korea",
+    "gender": "Women",
+    "type": "National"
+  },
+  {
+    "_id": {
+      "$oid": "15bc6cc18f24df0b91d18b5b"
+    },
+    "name": "Haiti",
+    "gender": "Men",
+    "type": "National"
+  },
+  {
+    "_id": {
+      "$oid": "7f24df6ca1741c8364d46f6f"
+    },
+    "name": "Canada",
+    "gender": "Men",
+    "type": "National"
+  },
+  {
+    "_id": {
+      "$oid": "b51fa0a13b7ba9406573d737"
+    },
+    "name": "Uruguay",
+    "gender": "Men",
+    "type": "National"
+  },
+  {
+    "_id": {
+      "$oid": "a944afacc638c034f4f5545c"
+    },
+    "name": "Nigeria",
+    "gender": "Women",
+    "type": "National"
+  },
+  {
+    "_id": {
+      "$oid": "6cafa7d81cc18fd591624ddc"
+    },
+    "name": "St. Kitts & Nevis",
+    "gender": "Men",
+    "type": "National"
+  },
+  {
+    "_id": {
+      "$oid": "5f9c5d8312c80228e6021c17"
+    },
+    "name": "Sporting Kansas City",
+    "gender": "Men",
+    "type": "Club"
+  },
+  {
+    "_id": {
+      "$oid": "5536b635ce4b0637accdd1cd"
+    },
+    "name": "Portland Timbers",
+    "gender": "Men",
+    "type": "Club"
+  },
+  {
+    "_id": {
+      "$oid": "3efd5ea4d2b5168d178da415"
+    },
+    "name": "Toronto FC",
+    "gender": "Men",
+    "type": "Club"
+  },
+  {
+    "_id": {
+      "$oid": "dec92a34d30d09a17b301212"
+    },
+    "name": "DC United",
+    "gender": "Men",
+    "type": "Club"
+  },
+  {
+    "_id": {
+      "$oid": "a2d2aa952e3b51d3f817aef2"
+    },
+    "name": "Seattle Sounders",
+    "gender": "Men",
+    "type": "Club"
+  },
+  {
+    "_id": {
+      "$oid": "2cd819cc0b7c8ffd38823f02"
+    },
+    "name": "San Jose Earthquakes",
+    "gender": "Men",
+    "type": "Club"
+  },
+  {
+    "_id": {
+      "$oid": "b10277e4d6bad040e59f0430"
+    },
+    "name": "Minnesota United",
+    "gender": "Men",
+    "type": "Club"
+  },
+  {
+    "_id": {
+      "$oid": "6b56b59d3753b96a374dcb2e"
+    },
+    "name": "Atlanta United",
+    "gender": "Men",
+    "type": "Club"
+  },
+  {
+    "_id": {
+      "$oid": "bf3ea8154e7623c435d7dcd8"
+    },
+    "name": "NYCFC",
+    "gender": "Men",
+    "type": "Club"
+  },
+  {
+    "_id": {
+      "$oid": "f047443638b1d42b63a39beb"
+    },
+    "name": "Houston Dynamo",
+    "gender": "Men",
+    "type": "Club"
+  },
+  {
+    "_id": {
+      "$oid": "0c72fefc9b04fcde9e58bdde"
+    },
+    "name": "Real Salt Lake",
+    "gender": "Men",
+    "type": "Club"
+  },
+  {
+    "_id": {
+      "$oid": "b2bd6b4ba9c7ff468e75ae6c"
+    },
+    "name": "Colorado Rapids",
+    "gender": "Men",
+    "type": "Club"
+  },
+  {
+    "_id": {
+      "$oid": "3db6b2e290aca90c3188a894"
+    },
+    "name": "Vancouver Whitecaps",
+    "gender": "Men",
+    "type": "Club"
+  },
+  {
+    "_id": {
+      "$oid": "e272176cfef328b9ffe22f24"
+    },
+    "name": "FC Dallas",
+    "gender": "Men",
+    "type": "Club"
+  },
+  {
+    "_id": {
+      "$oid": "65745638d2ed23d27e298464"
+    },
+    "name": "Chicago Fire",
+    "gender": "Men",
+    "type": "Club"
+  },
+  {
+    "_id": {
+      "$oid": "5ac457ffb64a57529fbddd37"
+    },
+    "name": "LA Galaxy",
+    "gender": "Men",
+    "type": "Club"
+  },
+  {
+    "_id": {
+      "$oid": "97e2d0f637bb1121ef2a7e88"
+    },
+    "name": "Nashville SC",
+    "gender": "Men",
+    "type": "Club"
+  },
+  {
+    "_id": {
+      "$oid": "95c2467eb3c7cb6cd8178bd8"
+    },
+    "name": "Columbus Crew",
+    "gender": "Men",
+    "type": "Club"
+  },
+  {
+    "_id": {
+      "$oid": "aad3cd28ff06bae7bb2adf47"
+    },
+    "name": "Union Omaha",
+    "gender": "Men",
+    "type": "Club"
+  },
+  {
+    "_id": {
+      "$oid": "2cdfdf37f2238efb8c18463b"
+    },
+    "name": "Tulsa Athletic",
+    "gender": "Men",
+    "type": "Club"
+  },
+  {
+    "_id": {
+      "$oid": "63f1a10de2ad352363069134"
+    },
+    "name": "St. Louis City",
+    "gender": "Men",
+    "type": "Club"
+  },
+  {
+    "_id": {
+      "$oid": "2c6dd1f2f972780dc1a32ba6"
+    },
+    "name": "Philadelphia Union",
+    "gender": "Men",
+    "type": "Club"
+  },
+  {
+    "_id": {
+      "$oid": "2591bd642fe113cbbbde3a91"
+    },
+    "name": "Inter Miami",
+    "gender": "Men",
+    "type": "Club"
+  },
+  {
+    "_id": {
+      "$oid": "4cab466c60dc8d13b7c40c59"
+    },
+    "name": "Toluca",
+    "gender": "Men",
+    "type": "Club"
+  },
+  {
+    "_id": {
+      "$oid": "31bf883e41a2898edef0c7d4"
+    },
+    "name": "Orlando",
+    "gender": "Men",
+    "type": "Club"
+  },
+  {
+    "_id": {
+      "$oid": "68807b11ba0a38446e0ae9fb"
+    },
+    "name": "Indy Eleven",
+    "gender": "Men",
+    "type": "Club"
+  },
+  {
+    "_id": {
+      "$oid": "346dc459a087820c8075a05f"
+    },
+    "name": "LAFC",
+    "gender": "Men",
+    "type": "Club"
+  },
+  {
+    "_id": {
+      "$oid": "609664b703977f206d81399b"
+    },
+    "name": "Kansas City Current",
+    "gender": "Women",
+    "type": "Club"
+  },
+  {
+    "_id": {
+      "$oid": "ea5c47f1d6496016794c5353"
+    },
+    "name": "Chicago Red Stars",
+    "gender": "Women",
+    "type": "Club"
+  },
+  {
+    "_id": {
+      "$oid": "f6eb689d85601f02eda67f48"
+    },
+    "name": "OL Reign",
+    "gender": "Women",
+    "type": "Club"
+  },
+  {
+    "_id": {
+      "$oid": "eabaa27d00e252ae98d91dcd"
+    },
+    "name": "Houston Dash",
+    "gender": "Women",
+    "type": "Club"
+  },
+  {
+    "_id": {
+      "$oid": "b34750212a815cac87c657e8"
+    },
+    "name": "Racing Louisville",
+    "gender": "Women",
+    "type": "Club"
+  },
+  {
+    "_id": {
+      "$oid": "555cbb6e6bfb8bc7eaa65322"
+    },
+    "name": "Gotham FC",
+    "gender": "Women",
+    "type": "Club"
+  },
+  {
+    "_id": {
+      "$oid": "24dba893bf1d699198c04690"
+    },
+    "name": "Angel City FC",
+    "gender": "Women",
+    "type": "Club"
+  },
+  {
+    "_id": {
+      "$oid": "fcc275aaa1c05dda09447a4a"
+    },
+    "name": "North Carolina Courage",
+    "gender": "Women",
+    "type": "Club"
+  },
+  {
+    "_id": {
+      "$oid": "c99e08d236fcecd48bd87e98"
+    },
+    "name": "Washington Spirit",
+    "gender": "Women",
+    "type": "Club"
+  },
+  {
+    "_id": {
+      "$oid": "15906c495bb010d525dc678b"
+    },
+    "name": "Orlando Pride",
+    "gender": "Women",
+    "type": "Club"
+  },
+  {
+    "_id": {
+      "$oid": "af874deb51a9675327f7af1e"
+    },
+    "name": "San Diego Wave",
+    "gender": "Women",
+    "type": "Club"
+  },
+  {
+    "_id": {
+      "$oid": "df213d5e61a2c7f9d52520b6"
+    },
+    "name": "Portland Thorns",
+    "gender": "Women",
+    "type": "Club"
+  },
+  {
+    "_id": {
+      "$oid": "6d866c21db109bb3eca72227"
+    },
+    "name": "Utah Royals",
+    "gender": "Women",
+    "type": "Club"
+  },
+  {
+    "_id": {
+      "$oid": "6b9cf0d33213e148bc27c7e1"
+    },
+    "name": "Chicago Stars",
+    "gender": "Women",
+    "type": "Club"
+  },
+  {
+    "_id": {
+      "$oid": "39ddc086d9cea58126014e80"
+    },
+    "name": "Seattle Reign",
+    "gender": "Women",
+    "type": "Club"
+  },
+  {
+    "_id": {
+      "$oid": "d16d3363d7deb47684a27f61"
+    },
+    "name": "Chelsea",
+    "gender": "Men",
+    "type": "Club"
+  },
+  {
+    "_id": {
+      "$oid": "d0c5087cd6fe290e7018e121"
+    },
+    "name": "Aston Villa",
+    "gender": "Men",
+    "type": "Club"
+  }
+]

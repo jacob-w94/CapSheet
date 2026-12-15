@@ -1,0 +1,1670 @@
+{
+  "us_national_teams": [
+    {
+      "cap": 1,
+      "date": "6/8/2015",
+      "team": "WNT",
+      "against": "Australia",
+      "location": "Winnipeg, Canada",
+      "type": "Women's World Cup",
+      "round": "Group Stage",
+      "goals_scored": 3,
+      "goals_allowed": 1,
+      "scorers": [
+        ["Megan Rapinoe", "", ""],
+        ["Megan Rapinoe", "", ""],
+        ["Christen Press", "", ""]
+      ]
+    },
+    {
+      "cap": 2,
+      "date": "6/12/2015",
+      "team": "WNT",
+      "against": "Sweden",
+      "location": "Winnipeg, Canada",
+      "type": "Women's World Cup",
+      "round": "Group Stage",
+      "goals_scored": 0,
+      "goals_allowed": 0,
+      "scorers": []
+    },
+    {
+      "cap": 3,
+      "date": "7/13/2015",
+      "team": "MNT",
+      "against": "Panama",
+      "location": "Kansas City, KS",
+      "type": "Gold Cup",
+      "round": "Group Stage",
+      "goals_scored": 1,
+      "goals_allowed": 1,
+      "scorers": [["Michael Bradley", "", ""]]
+    },
+    {
+      "cap": 4,
+      "date": "7/22/2016",
+      "team": "WNT",
+      "against": "Costa Rica",
+      "location": "Kansas City, KS",
+      "type": "Friendly",
+      "round": null,
+      "goals_scored": 4,
+      "goals_allowed": 0,
+      "scorers": [
+        ["Crystal Dunn", "", ""],
+        ["Mallory Pugh", "", ""],
+        ["Carli Lloyd", "", ""],
+        ["Christen Press", "", ""]
+      ]
+    },
+    {
+      "cap": 5,
+      "date": "11/11/2016",
+      "team": "MNT",
+      "against": "Mexico",
+      "location": "Columbus, OH",
+      "type": "WC Qualifier",
+      "round": null,
+      "goals_scored": 1,
+      "goals_allowed": 2,
+      "scorers": [["Bobby Wood", "", ""]]
+    },
+    {
+      "cap": 6,
+      "date": "7/8/2017",
+      "team": "MNT",
+      "against": "Panama",
+      "location": "Nashville, TN",
+      "type": "Gold Cup",
+      "round": "Group Stage",
+      "goals_scored": 1,
+      "goals_allowed": 1,
+      "scorers": [["Dom Dwyer", "", ""]]
+    },
+    {
+      "cap": 7,
+      "date": "7/12/2017",
+      "team": "MNT",
+      "against": "Martinique",
+      "location": "Tampa, FL",
+      "type": "Gold Cup",
+      "round": "Group Stage",
+      "goals_scored": 3,
+      "goals_allowed": 2,
+      "scorers": [
+        ["Omar Gonzalez", "", ""],
+        ["Jordan Morris", "", ""],
+        ["Jordan Morris", "", ""]
+      ]
+    },
+    {
+      "cap": 8,
+      "date": "7/15/2017",
+      "team": "MNT",
+      "against": "Nicaragua",
+      "location": "Cleveland, OH",
+      "type": "Gold Cup",
+      "round": "Group Stage",
+      "goals_scored": 3,
+      "goals_allowed": 0,
+      "scorers": [
+        ["Joe Corona", "", ""],
+        ["Kelyn Rowe", "", ""],
+        ["Matt Miazga", "", ""]
+      ]
+    },
+    {
+      "cap": 9,
+      "date": "7/19/2017",
+      "team": "MNT",
+      "against": "El Salvador",
+      "location": "Philadelphia, PA",
+      "type": "Gold Cup",
+      "round": "Quarterfinal",
+      "goals_scored": 2,
+      "goals_allowed": 0,
+      "scorers": [
+        ["Omar Gonzalez", "", ""],
+        ["Eric Lichaj", "", ""]
+      ]
+    },
+    {
+      "cap": 10,
+      "date": "7/22/2017",
+      "team": "MNT",
+      "against": "Costa Rica",
+      "location": "Arrlington, TX",
+      "type": "Gold Cup",
+      "round": "Semifinal",
+      "goals_scored": 2,
+      "goals_allowed": 0,
+      "scorers": [
+        ["Jozy Altidore", "", ""],
+        ["Clint Dempsey", "", ""]
+      ]
+    },
+    {
+      "cap": 11,
+      "date": "9/1/2017",
+      "team": "MNT",
+      "against": "Costa Rica",
+      "location": "Harrison, NJ",
+      "type": "WC Qualifier",
+      "round": null,
+      "goals_scored": 0,
+      "goals_allowed": 2,
+      "scorers": []
+    },
+    {
+      "cap": 12,
+      "date": "7/26/2018",
+      "team": "WNT",
+      "against": "Japan",
+      "location": "Kansas City, KS",
+      "type": "Tournament of Nations",
+      "round": null,
+      "goals_scored": 4,
+      "goals_allowed": 2,
+      "scorers": [
+        ["Alex Morgan", "", ""],
+        ["Alex Morgan", "", ""],
+        ["Alex Morgan", "", ""],
+        ["Megan Rapinoe", "", ""]
+      ]
+    },
+    {
+      "cap": 13,
+      "date": "9/11/2018",
+      "team": "MNT",
+      "against": "Mexico",
+      "location": "Nashville, TN",
+      "type": "Friendly",
+      "round": null,
+      "goals_scored": 1,
+      "goals_allowed": 0,
+      "scorers": [["Tyler Adams", "", ""]]
+    },
+    {
+      "cap": 14,
+      "date": "3/21/2019",
+      "team": "MNT",
+      "against": "Ecuador",
+      "location": "Orlando, FL",
+      "type": "Friendly",
+      "round": null,
+      "goals_scored": 1,
+      "goals_allowed": 0,
+      "scorers": [["Gyasi Zardes", "", ""]]
+    },
+    {
+      "cap": 15,
+      "date": "5/16/2019",
+      "team": "WNT",
+      "against": "New Zealand",
+      "location": "St. Louis, MO",
+      "type": "Friendly",
+      "round": null,
+      "goals_scored": 5,
+      "goals_allowed": 0,
+      "scorers": [
+        ["Tobin Heath", "", ""],
+        ["Rose Lavelle", "", ""],
+        ["Carli Lloyd", "", ""],
+        ["Carli Lloyd", "", ""],
+        ["Samantha Mewis", "", ""]
+      ]
+    },
+    {
+      "cap": 16,
+      "date": "6/22/2019",
+      "team": "MNT",
+      "against": "Trinidad & Tobago",
+      "location": "Cleveland, OH",
+      "type": "Gold Cup",
+      "round": "Group Stage",
+      "goals_scored": 6,
+      "goals_allowed": 0,
+      "scorers": [
+        ["Aaron Long", "", ""],
+        ["Aaron Long", "", ""],
+        ["Gyasi Zardes", "", ""],
+        ["Gyasi Zardes", "", ""],
+        ["Christian Pulisic", "", ""],
+        ["Paul Arriola", "", ""]
+      ]
+    },
+    {
+      "cap": 17,
+      "date": "6/26/2019",
+      "team": "MNT",
+      "against": "Panama",
+      "location": "Kansas City, KS",
+      "type": "Gold Cup",
+      "round": "Group Stage",
+      "goals_scored": 1,
+      "goals_allowed": 0,
+      "scorers": [["Jozy Altidore", "", ""]]
+    },
+    {
+      "cap": 18,
+      "date": "6/30/2019",
+      "team": "MNT",
+      "against": "Curaçao",
+      "location": "Philadelphia, PA",
+      "type": "Gold Cup",
+      "round": "Quarterfinal",
+      "goals_scored": 1,
+      "goals_allowed": 0,
+      "scorers": [["Weston McKennie", "", ""]]
+    },
+    {
+      "cap": 19,
+      "date": "7/3/2019",
+      "team": "MNT",
+      "against": "Jamaica",
+      "location": "Nashville, TN",
+      "type": "Gold Cup",
+      "round": "Semifinal",
+      "goals_scored": 3,
+      "goals_allowed": 1,
+      "scorers": [
+        ["Weston McKennie", "", ""],
+        ["Christian Pulisic", "", ""],
+        ["Christian Pulisic", "", ""]
+      ]
+    },
+    {
+      "cap": 20,
+      "date": "7/7/2019",
+      "team": "MNT",
+      "against": "Mexico",
+      "location": "Chicago, IL",
+      "type": "Gold Cup",
+      "round": "Final",
+      "goals_scored": 0,
+      "goals_allowed": 1,
+      "scorers": []
+    },
+    {
+      "cap": 21,
+      "date": "10/6/2019",
+      "team": "WNT",
+      "against": "South Korea",
+      "location": "Chicago, IL",
+      "type": "Victory Tour",
+      "round": null,
+      "goals_scored": 1,
+      "goals_allowed": 1,
+      "scorers": [["Carli Lloyd", "", ""]]
+    },
+    {
+      "cap": 22,
+      "date": "7/11/2021",
+      "team": "MNT",
+      "against": "Haiti",
+      "location": "Kansas City, KS",
+      "type": "Gold Cup",
+      "round": "Group Stage",
+      "goals_scored": 1,
+      "goals_allowed": 0,
+      "scorers": [["Sam Vines", "", ""]]
+    },
+    {
+      "cap": 23,
+      "date": "7/15/2021",
+      "team": "MNT",
+      "against": "Martinique",
+      "location": "Kansas City, KS",
+      "type": "Gold Cup",
+      "round": "Group Stage",
+      "goals_scored": 6,
+      "goals_allowed": 1,
+      "scorers": [
+        ["Daryl Dike", "", ""],
+        ["Daryl Dike", "", ""],
+        ["Wesley Camille (OG)", "", ""],
+        ["Miles Robinson", "", ""],
+        ["Gyasi Zardes", "", ""],
+        ["Nicholas Gioacchini", "", ""]
+      ]
+    },
+    {
+      "cap": 24,
+      "date": "7/18/2021",
+      "team": "MNT",
+      "against": "Canada",
+      "location": "Kansas City, KS",
+      "type": "Gold Cup",
+      "round": "Group Stage",
+      "goals_scored": 1,
+      "goals_allowed": 0,
+      "scorers": [["Shaq Moore", "", ""]]
+    },
+    {
+      "cap": 25,
+      "date": "9/5/2021",
+      "team": "MNT",
+      "against": "Canada",
+      "location": "Nashville, TN",
+      "type": "WC Qualifier",
+      "round": null,
+      "goals_scored": 1,
+      "goals_allowed": 1,
+      "scorers": [["Brenden Aaronson", "", ""]]
+    },
+    {
+      "cap": 26,
+      "date": "10/21/2021",
+      "team": "WNT",
+      "against": "South Korea",
+      "location": "Kansas City, KS",
+      "type": "Friendly",
+      "round": null,
+      "goals_scored": 0,
+      "goals_allowed": 0,
+      "scorers": []
+    },
+    {
+      "cap": 27,
+      "date": "11/12/2021",
+      "team": "MNT",
+      "against": "Mexico",
+      "location": "Cincinnati, OH",
+      "type": "WC Qualifier",
+      "round": null,
+      "goals_scored": 2,
+      "goals_allowed": 0,
+      "scorers": [
+        ["Christian Pulisic", "", ""],
+        ["Weston McKennie", "", ""]
+      ]
+    },
+    {
+      "cap": 28,
+      "date": "6/5/2022",
+      "team": "MNT",
+      "against": "Uruguay",
+      "location": "Kansas City, KS",
+      "type": "Friendly",
+      "round": null,
+      "goals_scored": 0,
+      "goals_allowed": 0,
+      "scorers": []
+    },
+    {
+      "cap": 29,
+      "date": "9/3/2022",
+      "team": "WNT",
+      "against": "Nigeria",
+      "location": "Kansas City, KS",
+      "type": "Friendly",
+      "round": null,
+      "goals_scored": 4,
+      "goals_allowed": 0,
+      "scorers": [
+        ["Sophia Smith", "", ""],
+        ["Sophia Smith", "", ""],
+        ["Lindsey Horan", "", ""],
+        ["Alex Morgan", "penalty", ""]
+      ]
+    },
+    {
+      "cap": 30,
+      "date": "6/28/2023",
+      "team": "MNT",
+      "against": "St. Kitts & Nevis",
+      "location": "St. Louis, MO",
+      "type": "Gold Cup",
+      "round": "Group Stage",
+      "goals_scored": 6,
+      "goals_allowed": 0,
+      "scorers": [
+        ["Djordje Mihailovic", "", ""],
+        ["Djordje Mihailovic", "", ""],
+        ["Bryan Reynolds", "", ""],
+        ["Jesus Ferreira", "", ""],
+        ["Jesus Ferreira", "", ""],
+        ["Jesus Ferreira", "", ""]
+      ]
+    },
+    {
+      "cap": 31,
+      "date": "7/1/2024",
+      "team": "MNT",
+      "against": "Uruguay",
+      "location": "Kansas City, MO",
+      "type": "Copa America",
+      "round": "Group Stage",
+      "goals_scored": 0,
+      "goals_allowed": 1,
+      "scorers": []
+    }
+  ],
+  "sporting_kc": [
+    {
+      "game": 1,
+      "date": "3/21/2015",
+      "against": "Portland Timbers",
+      "venue": "Home",
+      "type": "Regular Season",
+      "goals_scored": 0,
+      "goals_allowed": 0,
+      "scorers": []
+    },
+    {
+      "game": 2,
+      "date": "3/20/2016",
+      "against": "Toronto FC",
+      "venue": "Home",
+      "type": "Regular Season",
+      "goals_scored": 1,
+      "goals_allowed": 0,
+      "scorers": [["Brad Davis", "", ""]]
+    },
+    {
+      "game": 3,
+      "date": "5/27/2016",
+      "against": "DC United",
+      "venue": "Home",
+      "type": "Regular Season",
+      "goals_scored": 0,
+      "goals_allowed": 1,
+      "scorers": []
+    },
+    {
+      "game": 4,
+      "date": "7/24/2016",
+      "against": "Seattle Sounders",
+      "venue": "Home",
+      "type": "Regular Season",
+      "goals_scored": 3,
+      "goals_allowed": 0,
+      "scorers": [
+        ["Dom Dwyer", "", ""],
+        ["Dom Dwyer", "", ""],
+        ["Jacob Peterson", "", ""]
+      ]
+    },
+    {
+      "game": 5,
+      "date": "3/18/2017",
+      "against": "San Jose Earthquakes",
+      "venue": "Home",
+      "type": "Regular Season",
+      "goals_scored": 2,
+      "goals_allowed": 1,
+      "scorers": [
+        ["Benny Feilhaber", "", ""],
+        ["David Bingham (OG)", "", ""]
+      ]
+    },
+    {
+      "game": 6,
+      "date": "5/17/2017",
+      "against": "Seattle Sounders",
+      "venue": "Home",
+      "type": "Regular Season",
+      "goals_scored": 3,
+      "goals_allowed": 0,
+      "scorers": [
+        ["Gerso Fernandes", "", ""],
+        ["Gerso Fernandes", "", ""],
+        ["Gerso Fernandes", "", ""]
+      ]
+    },
+    {
+      "game": 7,
+      "date": "6/3/2017",
+      "against": "Minnesota United",
+      "venue": "Home",
+      "type": "Regular Season",
+      "goals_scored": 3,
+      "goals_allowed": 0,
+      "scorers": [
+        ["Ike Opara", "", ""],
+        ["Jimmy Medranda", "", ""],
+        ["Saad Abdul-Salaam", "", ""]
+      ]
+    },
+    {
+      "game": 8,
+      "date": "8/6/2017",
+      "against": "Atlanta United",
+      "venue": "Home",
+      "type": "Regular Season",
+      "goals_scored": 1,
+      "goals_allowed": 1,
+      "scorers": [["Benny Feilhaber", "penalty", ""]]
+    },
+    {
+      "game": 9,
+      "date": "3/4/2018",
+      "against": "NYCFC",
+      "venue": "Home",
+      "type": "Regular Season",
+      "goals_scored": 0,
+      "goals_allowed": 2,
+      "scorers": []
+    },
+    {
+      "game": 10,
+      "date": "6/23/2018",
+      "against": "Houston Dynamo",
+      "venue": "Home",
+      "type": "Regular Season",
+      "goals_scored": 3,
+      "goals_allowed": 2,
+      "scorers": [
+        ["Daniel Salloi", "", ""],
+        ["Diego Rubio", "", ""],
+        ["Khiry Shelton", "", ""]
+      ]
+    },
+    {
+      "game": 11,
+      "date": "9/30/2018",
+      "against": "Real Salt Lake",
+      "venue": "Home",
+      "type": "Regular Season",
+      "goals_scored": 1,
+      "goals_allowed": 1,
+      "scorers": [["Ike Opara", "", ""]]
+    },
+    {
+      "game": 12,
+      "date": "11/11/2018",
+      "against": "Real Salt Lake",
+      "venue": "Home",
+      "type": "Playoffs",
+      "goals_scored": 4,
+      "goals_allowed": 2,
+      "scorers": [
+        ["Diego Rubio", "", ""],
+        ["Daniel Salloi", "", ""],
+        ["Daniel Salloi", "", ""],
+        ["Ilie Sanchez", "", ""]
+      ]
+    },
+    {
+      "game": 13,
+      "date": "8/22/2019",
+      "against": "Minnesota United",
+      "venue": "Home",
+      "type": "Regular Season",
+      "goals_scored": 1,
+      "goals_allowed": 0,
+      "scorers": [["Erik Hurtado", "", ""]]
+    },
+    {
+      "game": 14,
+      "date": "9/21/2019",
+      "against": "Colorado Rapids",
+      "venue": "Home",
+      "type": "Regular Season",
+      "goals_scored": 2,
+      "goals_allowed": 3,
+      "scorers": [
+        ["Gerso Fernandes", "", ""],
+        ["Tommy Smith (OG)", "", ""]
+      ]
+    },
+    {
+      "game": 15,
+      "date": "3/7/2020",
+      "against": "Houston Dynamo",
+      "venue": "Home",
+      "type": "Regular Season",
+      "goals_scored": 4,
+      "goals_allowed": 0,
+      "scorers": [
+        ["Alan Pulido", "", ""],
+        ["Roger Espinoza", "", ""],
+        ["Gadi Kinda", "", ""],
+        ["Khiry Shelton", "", ""]
+      ]
+    },
+    {
+      "game": 16,
+      "date": "5/16/2021",
+      "against": "Vancouver Whitecaps",
+      "venue": "Home",
+      "type": "Regular Season",
+      "goals_scored": 3,
+      "goals_allowed": 0,
+      "scorers": [
+        ["Daniel Salloi", "", ""],
+        ["Alan Pulido", "", ""],
+        ["Alan Pulido", "", ""]
+      ]
+    },
+    {
+      "game": 17,
+      "date": "6/23/2021",
+      "against": "Colorado Rapids",
+      "venue": "Home",
+      "type": "Regular Season",
+      "goals_scored": 3,
+      "goals_allowed": 1,
+      "scorers": [
+        ["Daniel Salloi", "", ""],
+        ["Daniel Salloi", "", ""],
+        ["Felipe Hernandez", "", ""]
+      ]
+    },
+    {
+      "game": 18,
+      "date": "7/31/2021",
+      "against": "FC Dallas",
+      "venue": "Home",
+      "type": "Regular Season",
+      "goals_scored": 1,
+      "goals_allowed": 2,
+      "scorers": [["Johnny Russell", "", ""]]
+    },
+    {
+      "game": 19,
+      "date": "8/18/2021",
+      "against": "Portland Timbers",
+      "venue": "Home",
+      "type": "Regular Season",
+      "goals_scored": 1,
+      "goals_allowed": 1,
+      "scorers": [["Daniel Salloi", "", ""]]
+    },
+    {
+      "game": 20,
+      "date": "8/28/2021",
+      "against": "Colorado Rapids",
+      "venue": "Home",
+      "type": "Regular Season",
+      "goals_scored": 1,
+      "goals_allowed": 1,
+      "scorers": [["Johnny Russell", "", ""]]
+    },
+    {
+      "game": 21,
+      "date": "9/11/2021",
+      "against": "Chicago Fire",
+      "venue": "Home",
+      "type": "Regular Season",
+      "goals_scored": 2,
+      "goals_allowed": 0,
+      "scorers": [
+        ["Jose Mauri", "", ""],
+        ["Johnny Russell", "", ""]
+      ]
+    },
+    {
+      "game": 22,
+      "date": "9/15/2021",
+      "against": "Minnesota United",
+      "venue": "Home",
+      "type": "Regular Season",
+      "goals_scored": 4,
+      "goals_allowed": 0,
+      "scorers": [
+        ["Khiry Shelton", "", ""],
+        ["Daniel Salloi", "", ""],
+        ["Johnny Russell", "penalty", ""],
+        ["Cameron Duke", "", ""]
+      ]
+    },
+    {
+      "game": 23,
+      "date": "9/26/2021",
+      "against": "Seattle Sounders",
+      "venue": "Home",
+      "type": "Regular Season",
+      "goals_scored": 1,
+      "goals_allowed": 2,
+      "scorers": [["Johnny Russell", "", ""]]
+    },
+    {
+      "game": 24,
+      "date": "10/03/2021",
+      "against": "Houston Dynamo",
+      "venue": "Home",
+      "type": "Regular Season",
+      "goals_scored": 4,
+      "goals_allowed": 2,
+      "scorers": [
+        ["Johnny Russell", "penalty", ""],
+        ["Johnny Russell", "penalty", ""],
+        ["Daniel Salloi", "", ""],
+        ["Gadi Kinda", "", ""]
+      ]
+    },
+    {
+      "game": 25,
+      "date": "10/27/2021",
+      "against": "LA Galaxy",
+      "venue": "Home",
+      "type": "Regular Season",
+      "goals_scored": 2,
+      "goals_allowed": 0,
+      "scorers": [
+        ["Johnny Russell", "", ""],
+        ["Johnny Russell", "", ""]
+      ]
+    },
+    {
+      "game": 26,
+      "date": "11/7/2021",
+      "against": "Real Salt Lake",
+      "venue": "Home",
+      "type": "Regular Season",
+      "goals_scored": 0,
+      "goals_allowed": 1,
+      "scorers": []
+    },
+    {
+      "game": 27,
+      "date": "11/20/2021",
+      "against": "Vancouver Whitecaps",
+      "venue": "Home",
+      "type": "Playoffs",
+      "goals_scored": 3,
+      "goals_allowed": 1,
+      "scorers": [
+        ["Khiry Shelton", "", ""],
+        ["Nicolas Isimat-Marin", "", ""],
+        ["Graham Zusi", "", ""]
+      ]
+    },
+    {
+      "game": 28,
+      "date": "11/28/2021",
+      "against": "Real Salt Lake",
+      "venue": "Home",
+      "type": "Playoffs",
+      "goals_scored": 1,
+      "goals_allowed": 2,
+      "scorers": [["Johnny Russell", "penalty", ""]]
+    },
+    {
+      "game": 29,
+      "date": "3/5/2022",
+      "against": "Houston Dynamo",
+      "venue": "Home",
+      "type": "Regular Season",
+      "goals_scored": 1,
+      "goals_allowed": 0,
+      "scorers": [["Remi Walter", "", ""]]
+    },
+    {
+      "game": 30,
+      "date": "3/26/2022",
+      "against": "Real Salt Lake",
+      "venue": "Home",
+      "type": "Regular Season",
+      "goals_scored": 1,
+      "goals_allowed": 0,
+      "scorers": [["Johnny Russell", "", ""]]
+    },
+    {
+      "game": 31,
+      "date": "4/9/2022",
+      "against": "Nashville SC",
+      "venue": "Home",
+      "type": "Regular Season",
+      "goals_scored": 1,
+      "goals_allowed": 2,
+      "scorers": [["Remi Walter", "", ""]]
+    },
+    {
+      "game": 32,
+      "date": "4/23/2022",
+      "against": "Columbus Crew",
+      "venue": "Home",
+      "type": "Regular Season",
+      "goals_scored": 0,
+      "goals_allowed": 0,
+      "scorers": []
+    },
+    {
+      "game": 33,
+      "date": "5/10/2022",
+      "against": "FC Dallas",
+      "venue": "Home",
+      "type": "US Open Cup",
+      "goals_scored": 4,
+      "goals_allowed": 2,
+      "scorers": [
+        ["Nikola Vujnovic", "", ""],
+        ["Marinos Tzionis", "", ""],
+        ["Edwin Cerrillo (OG)", "", ""],
+        ["Khiry Shelton", "", ""]
+      ]
+    },
+    {
+      "game": 34,
+      "date": "5/18/2022",
+      "against": "Colorado Rapids",
+      "venue": "Home",
+      "type": "Regular Season",
+      "goals_scored": 2,
+      "goals_allowed": 1,
+      "scorers": [
+        ["Daniel Salloi", "", ""],
+        ["Daniel Salloi", "", ""]
+      ]
+    },
+    {
+      "game": 35,
+      "date": "5/25/2022",
+      "against": "Houston Dynamo",
+      "venue": "Home",
+      "type": "US Open Cup",
+      "goals_scored": 2,
+      "goals_allowed": 1,
+      "scorers": [
+        ["Johnny Russell", "", ""],
+        ["Johnny Russell", "", ""]
+      ]
+    },
+    {
+      "game": 36,
+      "date": "5/28/2022",
+      "against": "Vancouver Whitecaps",
+      "venue": "Home",
+      "type": "Regular Season",
+      "goals_scored": 0,
+      "goals_allowed": 1,
+      "scorers": []
+    },
+    {
+      "game": 37,
+      "date": "6/22/2022",
+      "against": "Union Omaha",
+      "venue": "Home",
+      "type": "US Open Cup",
+      "goals_scored": 6,
+      "goals_allowed": 0,
+      "scorers": [
+        ["Daniel Salloi", "", ""],
+        ["Daniel Salloi", "", ""],
+        ["Kortne Ford", "", ""],
+        ["Khiry Shelton", "", ""],
+        ["Felipe Hernandez", "", ""],
+        ["Felipe Hernandez", "", ""]
+      ]
+    },
+    {
+      "game": 38,
+      "date": "8/6/2022",
+      "against": "LA Galaxy",
+      "venue": "Home",
+      "type": "Regular Season",
+      "goals_scored": 4,
+      "goals_allowed": 2,
+      "scorers": [
+        ["Erik Thommy", "", ""],
+        ["William Agada", "", ""],
+        ["William Agada", "", ""],
+        ["Daniel Salloi", "", ""]
+      ]
+    },
+    {
+      "game": 39,
+      "date": "8/21/2022",
+      "against": "Portland Timbers",
+      "venue": "Home",
+      "type": "Regular Season",
+      "goals_scored": 4,
+      "goals_allowed": 1,
+      "scorers": [
+        ["William Agada", "", ""],
+        ["William Agada", "", ""],
+        ["Andreu Fontas", "", ""],
+        ["Erik Thommy", "", ""]
+      ]
+    },
+    {
+      "game": 40,
+      "date": "8/27/2022",
+      "against": "San Jose Earthquakes",
+      "venue": "Home",
+      "type": "Regular Season",
+      "goals_scored": 1,
+      "goals_allowed": 0,
+      "scorers": [["Daniel Salloi", "", ""]]
+    },
+    {
+      "game": 41,
+      "date": "10/2/2022",
+      "against": "Seattle Sounders",
+      "venue": "Home",
+      "type": "Regular Season",
+      "goals_scored": 1,
+      "goals_allowed": 0,
+      "scorers": [["William Agada", "", ""]]
+    },
+    {
+      "game": 42,
+      "date": "3/11/2023",
+      "against": "LA Galaxy",
+      "venue": "Home",
+      "type": "Regular Season",
+      "goals_scored": 0,
+      "goals_allowed": 0,
+      "scorers": []
+    },
+    {
+      "game": 43,
+      "date": "3/25/2023",
+      "against": "Seattle Sounders",
+      "venue": "Home",
+      "type": "Regular Season",
+      "goals_scored": 1,
+      "goals_allowed": 4,
+      "scorers": [["William Agada", "", ""]]
+    },
+    {
+      "game": 44,
+      "date": "4/8/2023",
+      "against": "Colorado Rapids",
+      "venue": "Home",
+      "type": "Regular Season",
+      "goals_scored": 0,
+      "goals_allowed": 1,
+      "scorers": []
+    },
+    {
+      "game": 45,
+      "date": "4/25/2023",
+      "against": "Tulsa Athletic",
+      "venue": "Home",
+      "type": "US Open Cup",
+      "goals_scored": 3,
+      "goals_allowed": 0,
+      "scorers": [
+        ["Daniel Salloi", "", ""],
+        ["Alan Pulido", "", ""],
+        ["Marinos Tzionis", "", ""]
+      ]
+    },
+    {
+      "game": 46,
+      "date": "5/20/2023",
+      "against": "St. Louis City",
+      "venue": "Away",
+      "type": "Regular Season",
+      "goals_scored": 0,
+      "goals_allowed": 4,
+      "scorers": []
+    },
+    {
+      "game": 47,
+      "date": "5/31/2023",
+      "against": "FC Dallas",
+      "venue": "Home",
+      "type": "Regular Season",
+      "goals_scored": 2,
+      "goals_allowed": 1,
+      "scorers": [
+        ["Gadi Kinda", "", ""],
+        ["Daniel Salloi", "", ""]
+      ]
+    },
+    {
+      "game": 48,
+      "date": "10/25/2023",
+      "against": "San Jose Earthquakes",
+      "venue": "Home",
+      "type": "Playoffs",
+      "goals_scored": 0,
+      "goals_allowed": 0,
+      "scorers": [],
+      "notes": "Advanced 4-2 on Penalties"
+    },
+    {
+      "game": 49,
+      "date": "11/5/2023",
+      "against": "St. Louis City",
+      "venue": "Home",
+      "type": "Playoffs",
+      "goals_scored": 2,
+      "goals_allowed": 1,
+      "scorers": [
+        ["Logan Ndembe", "", ""],
+        ["Daniel Salloi", "", ""]
+      ]
+    },
+    {
+      "game": 50,
+      "date": "3/2/2024",
+      "against": "Philadelphia Union",
+      "venue": "Home",
+      "type": "Regular Season",
+      "goals_scored": 1,
+      "goals_allowed": 1,
+      "scorers": [["Remi Walter", "", ""]]
+    },
+    {
+      "game": 51,
+      "date": "3/23/2024",
+      "against": "LA Galaxy",
+      "venue": "Home",
+      "type": "Regular Season",
+      "goals_scored": 2,
+      "goals_allowed": 3,
+      "scorers": [
+        ["Nemanja Radoja", "", ""],
+        ["William Agada", "", ""]
+      ]
+    },
+    {
+      "game": 52,
+      "date": "4/7/2024",
+      "against": "Portland Timbers",
+      "venue": "Home",
+      "type": "Regular Season",
+      "goals_scored": 3,
+      "goals_allowed": 3,
+      "scorers": [
+        ["William Agada", "", ""],
+        ["William Agada", "", ""],
+        ["Dany Rosero", "", ""]
+      ]
+    },
+    {
+      "game": 53,
+      "date": "4/13/2024",
+      "against": "Inter Miami",
+      "venue": "Home",
+      "type": "Regular Season",
+      "goals_scored": 2,
+      "goals_allowed": 3,
+      "scorers": [
+        ["Erik Thommy", "", ""],
+        ["Erik Thommy", "", ""]
+      ],
+      "notes": "Played at Arrowhead"
+    },
+    {
+      "game": 54,
+      "date": "4/20/2024",
+      "against": "St. Louis City",
+      "venue": "Home",
+      "type": "Regular Season",
+      "goals_scored": 3,
+      "goals_allowed": 3,
+      "scorers": [
+        ["Alan Pulido", "", ""],
+        ["Daniel Salloi", "", ""],
+        ["Erik Thommy", "", ""]
+      ]
+    },
+    {
+      "game": 55,
+      "date": "5/11/2024",
+      "against": "Houston Dynamo",
+      "venue": "Home",
+      "type": "Regular Season",
+      "goals_scored": 1,
+      "goals_allowed": 2,
+      "scorers": [["Daniel Salloi", "", ""]]
+    },
+    {
+      "game": 56,
+      "date": "5/29/2024",
+      "against": "Vancouver Whitecaps",
+      "venue": "Home",
+      "type": "Regular Season",
+      "goals_scored": 1,
+      "goals_allowed": 2,
+      "scorers": [["Marinos Tzionis", "", ""]]
+    },
+    {
+      "game": 57,
+      "date": "6/19/2024",
+      "against": "Real Salt Lake",
+      "venue": "Home",
+      "type": "Regular Season",
+      "goals_scored": 3,
+      "goals_allowed": 4,
+      "scorers": [
+        ["Stephen Afrifa", "", ""],
+        ["William Agada", "", ""],
+        ["William Agada", "", ""]
+      ]
+    },
+    {
+      "game": 58,
+      "date": "7/7/2024",
+      "against": "FC Dallas",
+      "venue": "Home",
+      "type": "Regular Season",
+      "goals_scored": 3,
+      "goals_allowed": 2,
+      "scorers": [
+        ["William Agada", "", ""],
+        ["William Agada", "", ""],
+        ["Memo Rodriguez", "", ""]
+      ]
+    },
+    {
+      "game": 59,
+      "date": "7/10/2024",
+      "against": "FC Dallas",
+      "venue": "Home",
+      "type": "US Open Cup",
+      "goals_scored": 2,
+      "goals_allowed": 1,
+      "scorers": [
+        ["William Agada", "", ""],
+        ["Dany Rosero", "", ""]
+      ]
+    },
+    {
+      "game": 60,
+      "date": "8/5/2024",
+      "against": "Toluca",
+      "venue": "Home",
+      "type": "Leagues Cup",
+      "goals_scored": 1,
+      "goals_allowed": 2,
+      "scorers": [["Stephen Afrifa", "", ""]]
+    },
+    {
+      "game": 61,
+      "date": "8/24/2024",
+      "against": "Orlando",
+      "venue": "Home",
+      "type": "Regular Season",
+      "goals_scored": 3,
+      "goals_allowed": 0,
+      "scorers": [
+        ["Brad Davis", "", ""],
+        ["Remi Walter", "", ""],
+        ["Daniel Salloi", "", ""]
+      ]
+    },
+    {
+      "game": 62,
+      "date": "8/27/2024",
+      "against": "Indy Eleven",
+      "venue": "Home",
+      "type": "US Open Cup",
+      "goals_scored": 2,
+      "goals_allowed": 0,
+      "scorers": [
+        ["Johnny Russell", "", ""],
+        ["Dany Rosero", "", ""]
+      ]
+    },
+    {
+      "game": 63,
+      "date": "9/18/2024",
+      "against": "Colorado Rapids",
+      "venue": "Home",
+      "type": "Regular Season",
+      "goals_scored": 4,
+      "goals_allowed": 1,
+      "scorers": [
+        ["Alan Pulido", "", ""],
+        ["Alan Pulido", "", ""],
+        ["Erik Thommy", "", ""],
+        ["Erik Thommy", "", ""]
+      ]
+    },
+    {
+      "game": 64,
+      "date": "10/5/2024",
+      "against": "LAFC",
+      "venue": "Home",
+      "type": "Regular Season",
+      "goals_scored": 0,
+      "goals_allowed": 3,
+      "scorers": []
+    },
+    {
+      "game": 65,
+      "date": "3/1/2025",
+      "against": "San Jose Earthquakes",
+      "venue": "Home",
+      "type": "Regular Season",
+      "goals_scored": 1,
+      "goals_allowed": 2,
+      "scorers": [["Dejan Joveljic", "penalty", ""]]
+    },
+    {
+      "game": 66,
+      "date": "3/22/2025",
+      "against": "LAFC",
+      "venue": "Home",
+      "type": "Regular Season",
+      "goals_scored": 0,
+      "goals_allowed": 2,
+      "scorers": []
+    },
+    {
+      "game": 67,
+      "date": "6/28/2025",
+      "against": "Real Salt Lake",
+      "venue": "Home",
+      "type": "Regular Season",
+      "goals_scored": 1,
+      "goals_allowed": 1,
+      "scorers": [["Erik Thommy", "", ""]]
+    },
+    {
+      "game": 68,
+      "date": "2/28/2026",
+      "against": "Columbus Crew",
+      "venue": "Home",
+      "type": "Regular Season",
+      "goals_scored": 2,
+      "goals_allowed": 2,
+      "scorers": [
+        ["Dejan Joveljic", "", 48],
+        ["Dejan Joveljic", "", 72]
+      ]
+    },
+    {
+      "game": 69,
+      "date": "7/22/2026",
+      "against": "Minnesota United",
+      "venue": "Home",
+      "type": "Regular Season",
+      "goals_scored": 2,
+      "goals_allowed": 1,
+      "scorers": [
+        ["Dejan Joveljic", "", 28],
+        ["Manu Garcia", "", 54]
+      ]
+    },
+    {
+      "game": 70,
+      "date": "9/12/2026",
+      "against": "LAFC",
+      "venue": "Home",
+      "type": "Regular Season",
+      "goals_scored": 3,
+      "goals_allowed": 1,
+      "scorers": [
+        ["Andre Luiz", "Justin Reynolds", 18],
+        ["Taylor Calheira", "", 31],
+        ["Jacob Bartlett", "", 71]
+      ]
+    }
+  ],
+  "kc_current": [
+    {
+      "game": 1,
+      "date": "5/26/2021",
+      "against": "Chicago Red Stars",
+      "venue": "Home",
+      "type": "Regular Season",
+      "goals_scored": 0,
+      "goals_allowed": 2,
+      "scorers": []
+    },
+    {
+      "game": 2,
+      "date": "10/30/2021",
+      "against": "OL Reign",
+      "type": "Regular Season",
+      "venue": "Home",
+      "goals_scored": 0,
+      "goals_allowed": 3,
+      "scorers": []
+    },
+    {
+      "game": 3,
+      "date": "4/15/2022",
+      "against": "Houston Dash",
+      "type": "Challenge Cup",
+      "venue": "Home",
+      "goals_scored": 2,
+      "goals_allowed": 1,
+      "scorers": [
+        ["Kristen Hamilton", "", ""],
+        ["Victoria Pickett", "", ""]
+      ]
+    },
+    {
+      "game": 4,
+      "date": "4/24/2022",
+      "against": "Chicago Red Stars",
+      "type": "Challenge Cup",
+      "venue": "Home",
+      "goals_scored": 2,
+      "goals_allowed": 1,
+      "scorers": [
+        ["Alex Loera", "", ""],
+        ["Kristen Hamilton", "", ""]
+      ]
+    },
+    {
+      "game": 5,
+      "date": "5/30/2022",
+      "against": "Racing Louisville",
+      "type": "Regular Season",
+      "venue": "Home",
+      "goals_scored": 1,
+      "goals_allowed": 0,
+      "scorers": [["Lo'eau LaBonta", "penalty", ""]]
+    },
+    {
+      "game": 6,
+      "date": "6/11/2022",
+      "against": "Gotham FC",
+      "type": "Regular Season",
+      "venue": "Home",
+      "goals_scored": 1,
+      "goals_allowed": 0,
+      "scorers": [["Kristen Hamilton", "", ""]]
+    },
+    {
+      "game": 7,
+      "date": "8/19/2022",
+      "against": "Angel City FC",
+      "type": "Regular Season",
+      "venue": "Home",
+      "goals_scored": 1,
+      "goals_allowed": 1,
+      "scorers": [["Lo'eau LaBonta", "penalty", ""]]
+    },
+    {
+      "game": 8,
+      "date": "8/28/2022",
+      "against": "North Carolina Courage",
+      "type": "Regular Season",
+      "venue": "Home",
+      "goals_scored": 3,
+      "goals_allowed": 2,
+      "scorers": [
+        ["Lo'eau LaBonta", "penalty", ""],
+        ["Cece Kizer", "", ""],
+        ["Kristen Hamilton", "", ""]
+      ]
+    },
+    {
+      "game": 9,
+      "date": "9/25/2022",
+      "against": "Washington Spirit",
+      "type": "Regular Season",
+      "venue": "Home",
+      "goals_scored": 3,
+      "goals_allowed": 0,
+      "scorers": [
+        ["Lo'eau LaBonta", "", ""],
+        ["Cece Kizer", "", ""],
+        ["Claire Lavogez", "", ""]
+      ]
+    },
+    {
+      "game": 10,
+      "date": "4/23/2023",
+      "against": "Orlando Pride",
+      "type": "Regular Season",
+      "venue": "Home",
+      "goals_scored": 2,
+      "goals_allowed": 0,
+      "scorers": [
+        ["Debinha", "", ""],
+        ["Debinha", "", ""]
+      ]
+    },
+    {
+      "game": 11,
+      "date": "5/14/2023",
+      "against": "San Diego Wave",
+      "type": "Regular Season",
+      "venue": "Home",
+      "goals_scored": 0,
+      "goals_allowed": 2,
+      "scorers": []
+    },
+    {
+      "game": 12,
+      "date": "6/3/2023",
+      "against": "North Carolina Courage",
+      "type": "Regular Season",
+      "venue": "Home",
+      "goals_scored": 1,
+      "goals_allowed": 0,
+      "scorers": [["Kristen Hamilton", "", ""]]
+    },
+    {
+      "game": 13,
+      "date": "6/14/2023",
+      "against": "Chicago Red Stars",
+      "type": "Challenge Cup",
+      "venue": "Home",
+      "goals_scored": 4,
+      "goals_allowed": 0,
+      "scorers": [
+        ["Debinha", "", ""],
+        ["Debinha", "", ""],
+        ["Vanessa DiBernardo", "", ""],
+        ["Cece Kizer", "", ""]
+      ]
+    },
+    {
+      "game": 14,
+      "date": "8/18/2023",
+      "against": "OL Reign",
+      "type": "Regular Season",
+      "venue": "Home",
+      "goals_scored": 1,
+      "goals_allowed": 0,
+      "scorers": [["Cece Kizer", "", ""]]
+    },
+    {
+      "game": 15,
+      "date": "10/7/2023",
+      "against": "Chicago Red Stars",
+      "type": "Regular Season",
+      "venue": "Home",
+      "goals_scored": 6,
+      "goals_allowed": 3,
+      "scorers": [
+        ["Amy Rodriguez", "", ""],
+        ["Lo'eau LaBonta", "", ""],
+        ["Alexa Spaanstra", "", ""],
+        ["Debinha", "", ""],
+        ["Cece Kizer", "", ""],
+        ["Mimmi Larsson", "", ""]
+      ]
+    },
+    {
+      "game": 16,
+      "date": "3/16/2024",
+      "against": "Portland Thorns",
+      "type": "Regular Season",
+      "venue": "Home",
+      "goals_scored": 5,
+      "goals_allowed": 4,
+      "scorers": [
+        ["Vanessa DiBernardo", "", ""],
+        ["Morgan Wheeler", "", ""],
+        ["Beatriz Zaneratto", "", ""],
+        ["Kristen Hamilton", "", ""],
+        ["Alex Pfeiffer", "", ""]
+      ]
+    },
+    {
+      "game": 17,
+      "date": "3/30/2024",
+      "against": "Angel City FC",
+      "type": "Regular Season",
+      "venue": "Home",
+      "goals_scored": 4,
+      "goals_allowed": 2,
+      "scorers": [
+        ["Vanessa DiBernardo", "", ""],
+        ["Alexa Spaanstra", "", ""],
+        ["Temwa Chawinga", "", ""],
+        ["Beatriz Zaneratto", "", ""]
+      ]
+    },
+    {
+      "game": 18,
+      "date": "5/12/2024",
+      "against": "North Carolina Courage",
+      "type": "Regular Season",
+      "venue": "Home",
+      "goals_scored": 1,
+      "goals_allowed": 0,
+      "scorers": [["Debinha", "", ""]]
+    },
+    {
+      "game": 19,
+      "date": "5/18/2024",
+      "against": "Racing Louisville",
+      "type": "Regular Season",
+      "venue": "Home",
+      "goals_scored": 3,
+      "goals_allowed": 3,
+      "scorers": [
+        ["Lo'eau LaBonta", "penalty", ""],
+        ["Michelle Cooper", "", ""],
+        ["Gabby Robinson", "", ""]
+      ]
+    },
+    {
+      "game": 20,
+      "date": "6/28/2024",
+      "against": "Houston Dash",
+      "type": "Regular Season",
+      "venue": "Home",
+      "goals_scored": 2,
+      "goals_allowed": 0,
+      "scorers": [
+        ["Temwa Chawinga", "", ""],
+        ["Temwa Chawinga", "", ""]
+      ]
+    },
+    {
+      "game": 21,
+      "date": "3/15/2025",
+      "against": "Portland Thorns",
+      "type": "Regular Season",
+      "venue": "Home",
+      "goals_scored": 3,
+      "goals_allowed": 1,
+      "scorers": [
+        ["Temwa Chawinga", "", ""],
+        ["Michelle Cooper", "", ""],
+        ["Debinha", "", ""]
+      ]
+    },
+    {
+      "game": 22,
+      "date": "3/29/2025",
+      "against": "Utah Royals",
+      "type": "Regular Season",
+      "venue": "Home",
+      "goals_scored": 3,
+      "goals_allowed": 0,
+      "scorers": [
+        ["Temwa Chawinga", "", ""],
+        ["Michelle Cooper", "", ""],
+        ["Debinha", "", ""]
+      ]
+    },
+    {
+      "game": 23,
+      "date": "3/14/2026",
+      "against": "Utah Royals",
+      "type": "Regular Season",
+      "venue": "Home",
+      "goals_scored": 2,
+      "goals_allowed": 1,
+      "scorers": [
+        ["Croix Bethune", "", 57],
+        ["Ally Sentnor", "", 69]
+      ]
+    },
+    {
+      "game": 24,
+      "date": "4/4/2026",
+      "against": "Gotham FC",
+      "type": "Regular Season",
+      "venue": "Home",
+      "goals_scored": 2,
+      "goals_allowed": 1,
+      "scorers": [
+        ["Debinha", "", ""],
+        ["Michelle Cooper", "", ""]
+      ]
+    },
+    {
+      "game": 25,
+      "date": "5/10/2026",
+      "against": "Chicago Stars",
+      "type": "Regular Season",
+      "venue": "Home",
+      "goals_scored": 3,
+      "goals_allowed": 0,
+      "scorers": [
+        ["Temwa Chawinga", "", ""],
+        ["Temwa Chawinga", "", ""],
+        ["Temwa Chawinga", "", ""]
+      ]
+    },
+    {
+      "game": 26,
+      "date": "8/1/2026",
+      "against": "Angel City FC",
+      "type": "Regular Season",
+      "venue": "Home",
+      "goals_scored": 1,
+      "goals_allowed": 1,
+      "scorers": [["Haley Hopkins", "Izzy Rodriguez", 26]]
+    },
+    {
+      "game": 27,
+      "date": "8/22/2026",
+      "against": "Seattle Reign",
+      "type": "Regular Season",
+      "venue": "Home",
+      "goals_scored": 1,
+      "goals_allowed": 1,
+      "scorers": [["Debinha", "", 51]]
+    },
+    {
+      "game": 28,
+      "date": "10/25/2026",
+      "against": "Washington Spirit",
+      "type": "Regular Season",
+      "venue": "Home",
+      "goals_scored": 2,
+      "goals_allowed": 1,
+      "scorers": [
+        ["Lo'eau LaBonta", "", 14],
+        ["Vanessa DiBernardo", "Croix Bethune", 17]
+      ]
+    }
+  ],
+  "chelsea": [
+    {
+      "game": 1,
+      "date": "9/24/2023",
+      "against": "Aston Villa",
+      "venue": "Home",
+      "type": "Premier League",
+      "goals_scored": 0,
+      "goals_allowed": 1,
+      "scorers": []
+    }
+  ],
+  "other_games": [
+    {
+      "game": 1,
+      "date": "11/23/2024",
+      "team_1": "Orlando Pride",
+      "team_2": "Washington Spirit",
+      "competition": "NWSL Playoffs",
+      "round": "Final",
+      "location": "Kansas City, MO",
+      "stadium": "CPKC Stadium",
+      "goals_scored": 1,
+      "goals_allowed": 0,
+      "winner": "Orlando Pride",
+      "scorers": [["Barbra Banda", "", ""]]
+    }
+  ]
+}
